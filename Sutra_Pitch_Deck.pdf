@@ -1,691 +1,219 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R] /Count 7 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/BaseFont /ZapfDingbats /Name /F3 /Subtype /Type1 /Type /Font
+>>
 endobj
 5 0 obj
-<< /Length 1134 >>
-stream
-0.043 0.067 0.125 rg
-0 0 792 445.5 re f
-0.961 0.620 0.043 rg
-0 439.5 792 6 re f
-0.082 0.118 0.188 rg
-0 0 792 28 re f
-BT
-/F2 8 Tf
-0.580 0.639 0.722 rg
-36 10 Td
-(SUTRA " Scaler Wispr Hackathon Round 2 Build " Slide 1 of 7) Tj
-470 0 Td
-(Theme: Everyday Access for All " Confidential) Tj
-ET
-0.118 0.161 0.231 rg
-60 60 672 325.5 re f
-0.200 0.255 0.333 RG 1.5 w
-60 60 672 325.5 re S
-0.078 0.722 0.651 rg
-90 324 380 22 re f
-BT
-/F1 9 Tf
-0.020 0.184 0.180 rg
-100 331 Td
-(SCALER WISPR HACKATHON 2026 " ROUND 2 PROTOTYPE) Tj
-ET
-BT
-/F1 38 Tf
-0.961 0.620 0.043 rg
-90 270 Td
-(SUTRA " 8B$M0) Tj
-/F1 16 Tf
-0.973 0.980 0.988 rg
-0 -32 Td
-(Voice-First Legal Intake & Statutory Compliance Navigator) Tj
-/F2 12 Tf
-0.796 0.835 0.882 rg
-0 -24 Td
-(Democratizing Indian labor law protections for 400M+ blue-collar & informal workers through speech.) Tj
-ET
-0.082 0.118 0.188 rg
-90 90 612 55 re f
-BT
-/F1 10 Tf
-0.961 0.620 0.043 rg
-110 125 Td
-(Track: Everyday Access for All / Livelihoods) Tj
-280 0 Td
-(Builder: Swati Gupta) Tj
--280 -18 Td
-/F2 10 Tf
-0.941 0.961 0.980 rg
-(Stack: WisprFlow " Statutory Labor Graph " Docker) Tj
-280 0 Td
-(Date: November 2026) Tj
-ET
-endstream
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
 endobj
 6 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445.5] /Contents 5 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+<<
+/Contents 17 0 R /MediaBox [ 0 0 792 612 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 7 0 obj
-<< /Length 1885 >>
-stream
-0.043 0.067 0.125 rg
-0 0 792 445.5 re f
-0.961 0.620 0.043 rg
-0 439.5 792 6 re f
-0.082 0.118 0.188 rg
-0 0 792 28 re f
-BT
-/F2 8 Tf
-0.580 0.639 0.722 rg
-36 10 Td
-(SUTRA " Scaler Wispr Hackathon Round 2 Build " Slide 2 of 7) Tj
-470 0 Td
-(Theme: Everyday Access for All " Confidential) Tj
-ET
-BT
-/F1 18 Tf
-0.961 0.620 0.043 rg
-40 403.5 Td
-(1. PROBLEM & SOLUTION: BREAKING THE WAGE THEFT TRAP) Tj
-/F2 11 Tf
-0.796 0.835 0.882 rg
-0 -18 Td
-(Who has the problem and how Sutra directly solves it) Tj
-ET
-0.200 0.255 0.333 RG 1 w
-40 375.5 m 752 375.5 l S
-0.118 0.161 0.231 rg
-40 65 346 290 re f
-0.200 0.255 0.333 RG 1 w
-40 65 346 290 re S
-0.937 0.267 0.267 rg
-55 323 190 18 re f
-BT
-/F1 8 Tf
-1 1 1 rg
-65 330 Td
-(THE UNREPORTED PROBLEM) Tj
-/F1 13 Tf
-0.973 0.980 0.988 rg
--10 -26 Td
-(400M+ Workers Face Systematic Wage Theft) Tj
-/F2 10 Tf
-0.796 0.835 0.882 rg
-0 -32 Td
-(" Over 90% of blue-collar wage disputes in India go unreported due to fear, cost, and literacy barriers.) Tj
-0 -32 Td
-(" Arbitrary 10-15 day pay deductions and sudden terminations leave families without basic sustenance.) Tj
-0 -32 Td
-(" State complaint portals \(e-Shram, Samadhan\) require typing complex web forms in dense English legalese.) Tj
-ET
-0.118 0.161 0.231 rg
-406 65 346 290 re f
-0.200 0.255 0.333 RG 1 w
-406 65 346 290 re S
-0.078 0.722 0.651 rg
-421 323 190 18 re f
-BT
-/F1 8 Tf
-0.020 0.184 0.180 rg
-431 330 Td
-(THE SUTRA SOLUTION) Tj
-/F1 13 Tf
-0.973 0.980 0.988 rg
--10 -26 Td
-(Voice-First Statutory Legal Navigator) Tj
-/F2 10 Tf
-0.796 0.835 0.882 rg
-0 -32 Td
-(" Worker speaks naturally in conversational Hindi/Hinglish for 60 seconds describing the dispute.) Tj
-0 -32 Td
-(" Acoustic noise filtering handles harsh industrial environments \(factories, construction sites, traffic\).) Tj
-0 -32 Td
-(" Instantly maps speech to Indian labor statutes \(Payment of Wages Act 1936 Sec 15\) and auto-drafts bilingual notice.) Tj
-ET
-endstream
+<<
+/Contents 18 0 R /MediaBox [ 0 0 792 612 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 8 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445.5] /Contents 7 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+<<
+/Contents 19 0 R /MediaBox [ 0 0 792 612 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 9 0 obj
-<< /Length 1997 >>
-stream
-0.043 0.067 0.125 rg
-0 0 792 445.5 re f
-0.961 0.620 0.043 rg
-0 439.5 792 6 re f
-0.082 0.118 0.188 rg
-0 0 792 28 re f
-BT
-/F2 8 Tf
-0.580 0.639 0.722 rg
-36 10 Td
-(SUTRA " Scaler Wispr Hackathon Round 2 Build " Slide 3 of 7) Tj
-470 0 Td
-(Theme: Everyday Access for All " Confidential) Tj
-ET
-BT
-/F1 18 Tf
-0.961 0.620 0.043 rg
-40 403.5 Td
-(2. WHO IT IS FOR: 400 MILLION INFORMAL SECTOR WORKERS) Tj
-/F2 11 Tf
-0.796 0.835 0.882 rg
-0 -18 Td
-(Target user breakdown across Indias core unorganized workforce) Tj
-ET
-0.200 0.255 0.333 RG 1 w
-40 375.5 m 752 375.5 l S
-0.118 0.161 0.231 rg
-40 65 224 290 re f
-0.200 0.255 0.333 RG 1 w
-40 65 224 290 re S
-0.078 0.722 0.651 rg
-40 351 224 4 re f
-0.059 0.443 0.404 rg
-56 321 120 18 re f
-BT
-/F1 8 Tf
-0.973 0.980 0.988 rg
-64 328 Td
-(120M+ WORKERS) Tj
-/F1 13 Tf
-0.961 0.620 0.043 rg
--8 -30 Td
-(Factory Hands & Micro-Manufacturing) Tj
-/F2 10 Tf
-0.796 0.835 0.882 rg
-0 -24 Td
-(Garment, chemical, and metal fabrication laborers suffering arbitrary salary cuts at month-end without statutory pay slips.) Tj
-ET
-0.118 0.161 0.231 rg
-284 65 224 290 re f
-0.200 0.255 0.333 RG 1 w
-284 65 224 290 re S
-0.078 0.722 0.651 rg
-284 351 224 4 re f
-0.059 0.443 0.404 rg
-300 321 120 18 re f
-BT
-/F1 8 Tf
-0.973 0.980 0.988 rg
-308 328 Td
-(75M+ WORKERS) Tj
-/F1 13 Tf
-0.961 0.620 0.043 rg
--8 -30 Td
-(Daily-Wage Construction Laborers) Tj
-/F2 10 Tf
-0.796 0.835 0.882 rg
-0 -24 Td
-(Vulnerable to thekedar \(contractor\) defaults, unpaid double-duty overtime, and abrupt dismissal without notice compensation.) Tj
-ET
-0.118 0.161 0.231 rg
-528 65 224 290 re f
-0.200 0.255 0.333 RG 1 w
-528 65 224 290 re S
-0.078 0.722 0.651 rg
-528 351 224 4 re f
-0.059 0.443 0.404 rg
-544 321 120 18 re f
-BT
-/F1 8 Tf
-0.973 0.980 0.988 rg
-552 328 Td
-(15M+ WORKERS) Tj
-/F1 13 Tf
-0.961 0.620 0.043 rg
--8 -30 Td
-(Gig Delivery & Transport Drivers) Tj
-/F2 10 Tf
-0.796 0.835 0.882 rg
-0 -24 Td
-(E-commerce and ride-hailing drivers facing sudden algorithm deactivations, withheld payout batches, and zero dispute clarity.) Tj
-ET
-endstream
+<<
+/Contents 20 0 R /MediaBox [ 0 0 792 612 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 10 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445.5] /Contents 9 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+<<
+/Contents 21 0 R /MediaBox [ 0 0 792 612 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 11 0 obj
-<< /Length 2229 >>
-stream
-0.043 0.067 0.125 rg
-0 0 792 445.5 re f
-0.961 0.620 0.043 rg
-0 439.5 792 6 re f
-0.082 0.118 0.188 rg
-0 0 792 28 re f
-BT
-/F2 8 Tf
-0.580 0.639 0.722 rg
-36 10 Td
-(SUTRA " Scaler Wispr Hackathon Round 2 Build " Slide 4 of 7) Tj
-470 0 Td
-(Theme: Everyday Access for All " Confidential) Tj
-ET
-BT
-/F1 18 Tf
-0.961 0.620 0.043 rg
-40 403.5 Td
-(HOW SUTRA WORKS: ZERO-TYPING END-TO-END FLOW) Tj
-/F2 11 Tf
-0.796 0.835 0.882 rg
-0 -18 Td
-(From emotional colloquial speech to an enforceable statutory demand notice) Tj
-ET
-0.200 0.255 0.333 RG 1 w
-40 375.5 m 752 375.5 l S
-0.118 0.161 0.231 rg
-40 70 163 280 re f
-0.200 0.255 0.333 RG 1 w
-40 70 163 280 re S
-0.961 0.620 0.043 rg
-56 308 32 32 re f
-BT
-/F1 14 Tf
-0.043 0.067 0.125 rg
-64 322 Td
-(01) Tj
-/F1 11 Tf
-0.973 0.980 0.988 rg
--8 -34 Td
-(Spoken Vernacular Intake) Tj
-/F2 9.5 Tf
-0.796 0.835 0.882 rg
-0 -24 Td
-(Worker speaks naturally in regional dialect: "Supervisor ne pichle 15 din ka 8000 rupaye rokk liya aur dhamki di".) Tj
-ET
-0.118 0.161 0.231 rg
-223 70 163 280 re f
-0.200 0.255 0.333 RG 1 w
-223 70 163 280 re S
-0.961 0.620 0.043 rg
-239 308 32 32 re f
-BT
-/F1 14 Tf
-0.043 0.067 0.125 rg
-247 322 Td
-(02) Tj
-/F1 11 Tf
-0.973 0.980 0.988 rg
--8 -34 Td
-(Acoustic Noise Filter) Tj
-/F2 9.5 Tf
-0.796 0.835 0.882 rg
-0 -24 Td
-(WisprFlow acoustic filter suppresses industrial machinery and road noise while extracting employer, amount, and duration.) Tj
-ET
-0.118 0.161 0.231 rg
-406 70 163 280 re f
-0.200 0.255 0.333 RG 1 w
-406 70 163 280 re S
-0.961 0.620 0.043 rg
-422 308 32 32 re f
-BT
-/F1 14 Tf
-0.043 0.067 0.125 rg
-430 322 Td
-(03) Tj
-/F1 11 Tf
-0.973 0.980 0.988 rg
--8 -34 Td
-(Statutory Mapping Engine) Tj
-/F2 9.5 Tf
-0.796 0.835 0.882 rg
-0 -24 Td
-(Deterministic rules map facts to Payment of Wages Act Sec 15 \(up to 10x compensation\) or Industrial Disputes Act Sec 25F.) Tj
-ET
-0.118 0.161 0.231 rg
-589 70 163 280 re f
-0.200 0.255 0.333 RG 1 w
-589 70 163 280 re S
-0.961 0.620 0.043 rg
-605 308 32 32 re f
-BT
-/F1 14 Tf
-0.043 0.067 0.125 rg
-613 322 Td
-(04) Tj
-/F1 11 Tf
-0.973 0.980 0.988 rg
--8 -34 Td
-(One-Tap WhatsApp Dispatch) Tj
-/F2 9.5 Tf
-0.796 0.835 0.882 rg
-0 -24 Td
-(Auto-generates bilingual notice \(Hindi + English\) dispatched to employer and District Legal Services Authority \(DLSA\).) Tj
-ET
-endstream
+<<
+/Contents 22 0 R /MediaBox [ 0 0 792 612 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 12 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445.5] /Contents 11 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+<<
+/Contents 23 0 R /MediaBox [ 0 0 792 612 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 13 0 obj
-<< /Length 1950 >>
-stream
-0.043 0.067 0.125 rg
-0 0 792 445.5 re f
-0.961 0.620 0.043 rg
-0 439.5 792 6 re f
-0.082 0.118 0.188 rg
-0 0 792 28 re f
-BT
-/F2 8 Tf
-0.580 0.639 0.722 rg
-36 10 Td
-(SUTRA " Scaler Wispr Hackathon Round 2 Build " Slide 5 of 7) Tj
-470 0 Td
-(Theme: Everyday Access for All " Confidential) Tj
-ET
-BT
-/F1 18 Tf
-0.961 0.620 0.043 rg
-40 403.5 Td
-(3. WHAT IT DEPENDS ON: ARCHITECTURE & FAILURE RESILIENCE) Tj
-/F2 11 Tf
-0.796 0.835 0.882 rg
-0 -18 Td
-(Clear analysis of AI dependencies, API costs, and graceful offline fallbacks) Tj
-ET
-0.200 0.255 0.333 RG 1 w
-40 375.5 m 752 375.5 l S
-0.118 0.161 0.231 rg
-40 65 346 290 re f
-0.200 0.255 0.333 RG 1 w
-40 65 346 290 re S
-0.937 0.267 0.267 rg
-55 323 190 18 re f
-BT
-/F1 8 Tf
-1 1 1 rg
-65 330 Td
-(CORE DEPENDENCIES) Tj
-/F1 13 Tf
-0.973 0.980 0.988 rg
--10 -26 Td
-(Technology Services Utilized) Tj
-/F2 10 Tf
-0.796 0.835 0.882 rg
-0 -32 Td
-(" WisprFlow Speech API / Web Speech API: For multi-dialect Indian acoustic transcription and noise isolation.) Tj
-0 -32 Td
-(" Lightweight LLM Parser \(Gemini / Whisper\): For extracting structured entities from emotional narratives.) Tj
-0 -32 Td
-(" Statutory Legal Knowledge Graph: Deterministic rule engine encoding Indian labor acts \(zero cloud dependency\).) Tj
-ET
-0.118 0.161 0.231 rg
-406 65 346 290 re f
-0.200 0.255 0.333 RG 1 w
-406 65 346 290 re S
-0.078 0.722 0.651 rg
-421 323 190 18 re f
-BT
-/F1 8 Tf
-0.020 0.184 0.180 rg
-431 330 Td
-(RESILIENCE & COST FAIL-SAFES) Tj
-/F1 13 Tf
-0.973 0.980 0.988 rg
--10 -26 Td
-(What If Services Get Costly or Fail?) Tj
-/F2 10 Tf
-0.796 0.835 0.882 rg
-0 -32 Td
-(" Cost Mitigation: On-device quantized Whisper \(0.5s local inference\) eliminates per-minute cloud API costs.) Tj
-0 -32 Td
-(" Zero-Key Default Mode: Built-in deterministic heuristic parser operates 100% offline with zero external API keys.) Tj
-0 -32 Td
-(" Network Failure Fallback: If cloud STT drops, browser client falls back to native Web Speech API + SMS/WhatsApp deep-link.) Tj
-ET
-endstream
+<<
+/Contents 24 0 R /MediaBox [ 0 0 792 612 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 14 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445.5] /Contents 13 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+<<
+/PageMode /UseNone /Pages 16 0 R /Type /Catalog
+>>
 endobj
 15 0 obj
-<< /Length 2113 >>
-stream
-0.043 0.067 0.125 rg
-0 0 792 445.5 re f
-0.961 0.620 0.043 rg
-0 439.5 792 6 re f
-0.082 0.118 0.188 rg
-0 0 792 28 re f
-BT
-/F2 8 Tf
-0.580 0.639 0.722 rg
-36 10 Td
-(SUTRA " Scaler Wispr Hackathon Round 2 Build " Slide 6 of 7) Tj
-470 0 Td
-(Theme: Everyday Access for All " Confidential) Tj
-ET
-BT
-/F1 18 Tf
-0.961 0.620 0.043 rg
-40 403.5 Td
-(MEASURABLE IMPACT: 6-MONTH PILOT TARGETS) Tj
-/F2 11 Tf
-0.796 0.835 0.882 rg
-0 -18 Td
-(Restoring power symmetry and capital to Indias most vulnerable workers) Tj
-ET
-0.200 0.255 0.333 RG 1 w
-40 375.5 m 752 375.5 l S
-0.118 0.161 0.231 rg
-40 215 346 135 re f
-0.200 0.255 0.333 RG 1 w
-40 215 346 135 re S
-0.961 0.620 0.043 rg
-40 215 6 135 re f
-BT
-/F1 28 Tf
-0.961 0.620 0.043 rg
-64 305 Td
-(35%+) Tj
-/F1 11 Tf
-0.973 0.980 0.988 rg
-0 -24 Td
-(Pre-Litigation Settlement Rate) Tj
-/F2 9.5 Tf
-0.796 0.835 0.882 rg
-0 -18 Td
-(Disputes resolved within 14 days of WhatsApp statutory notice without court action.) Tj
-ET
-0.118 0.161 0.231 rg
-406 215 346 135 re f
-0.200 0.255 0.333 RG 1 w
-406 215 346 135 re S
-0.961 0.620 0.043 rg
-406 215 6 135 re f
-BT
-/F1 28 Tf
-0.961 0.620 0.043 rg
-430 305 Td
-(80%+) Tj
-/F1 11 Tf
-0.973 0.980 0.988 rg
-0 -24 Td
-(First-Attempt Voice Completion) Tj
-/F2 9.5 Tf
-0.796 0.835 0.882 rg
-0 -18 Td
-(Workers successfully generating actionable legal notices on their first voice interaction.) Tj
-ET
-0.118 0.161 0.231 rg
-40 65 346 135 re f
-0.200 0.255 0.333 RG 1 w
-40 65 346 135 re S
-0.961 0.620 0.043 rg
-40 65 6 135 re f
-BT
-/F1 28 Tf
-0.961 0.620 0.043 rg
-64 155 Td
-(INR 50L+) Tj
-/F1 11 Tf
-0.973 0.980 0.988 rg
-0 -24 Td
-(Withheld Wages Restored) Tj
-/F2 9.5 Tf
-0.796 0.835 0.882 rg
-0 -18 Td
-(Target cumulative wages recovered directly into workers accounts in initial pilot clusters.) Tj
-ET
-0.118 0.161 0.231 rg
-406 65 346 135 re f
-0.200 0.255 0.333 RG 1 w
-406 65 346 135 re S
-0.961 0.620 0.043 rg
-406 65 6 135 re f
-BT
-/F1 28 Tf
-0.961 0.620 0.043 rg
-430 155 Td
-(0 INR) Tj
-/F1 11 Tf
-0.973 0.980 0.988 rg
-0 -24 Td
-(Cost to the Aggrieved Worker) Tj
-/F2 9.5 Tf
-0.796 0.835 0.882 rg
-0 -18 Td
-(Completely free, open-source access eliminating exploitative middleman legal fees.) Tj
-ET
-endstream
+<<
+/Author (\(anonymous\)) /CreationDate (D:20261127225122+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261127225122+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
+>>
 endobj
 16 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445.5] /Contents 15 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+<<
+/Count 8 /Kids [ 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R ] /Type /Pages
+>>
 endobj
 17 0 obj
-<< /Length 2107 >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 850
+>>
 stream
-0.043 0.067 0.125 rg
-0 0 792 445.5 re f
-0.961 0.620 0.043 rg
-0 439.5 792 6 re f
-0.082 0.118 0.188 rg
-0 0 792 28 re f
-BT
-/F2 8 Tf
-0.580 0.639 0.722 rg
-36 10 Td
-(SUTRA " Scaler Wispr Hackathon Round 2 Build " Slide 7 of 7) Tj
-470 0 Td
-(Theme: Everyday Access for All " Confidential) Tj
-ET
-BT
-/F1 18 Tf
-0.961 0.620 0.043 rg
-40 403.5 Td
-(4. LAUNCH PLAN: HOW WE REACH OUR FIRST USERS & GROW) Tj
-/F2 11 Tf
-0.796 0.835 0.882 rg
-0 -18 Td
-(Grassroots distribution strategy to bypass digital literacy bottlenecks) Tj
-ET
-0.200 0.255 0.333 RG 1 w
-40 375.5 m 752 375.5 l S
-0.150 0.100 0.100 rg
-40 280 712 75 re f
-0.937 0.267 0.267 RG 1 w
-40 280 712 75 re S
-BT
-/F1 10 Tf
-0.937 0.267 0.267 rg
-56 332 Td
-(GO-TO-MARKET CHALLENGE: Reaching Informal Workers Without Traditional Digital Ads) Tj
-/F2 9.5 Tf
-0.973 0.980 0.988 rg
-0 -18 Td
-(Mitigation Strategy: Partner directly with industrial clusters, Mazdoor Kisan Shakti Sangathan \(MKSS\), SEWA, and auto-driver unions to distribute Sutra via QR voice stickers at labor chowks.) Tj
-ET
-0.118 0.161 0.231 rg
-40 65 224 190 re f
-0.200 0.255 0.333 RG 1 w
-40 65 224 190 re S
-0.078 0.722 0.651 rg
-54 223 140 20 re f
-BT
-/F1 8.5 Tf
-0.043 0.067 0.125 rg
-62 231 Td
-(Phase 1: Pilot \(M1-3\)) Tj
-/F2 9.5 Tf
-0.796 0.835 0.882 rg
--8 -32 Td
-(Deploy in Okhla \(Delhi\) & Peenya \(Bengaluru\) targeting 5,000 workers via DLSA legal clinics & labor nakas.) Tj
-ET
-0.118 0.161 0.231 rg
-284 65 224 190 re f
-0.200 0.255 0.333 RG 1 w
-284 65 224 190 re S
-0.078 0.722 0.651 rg
-298 223 140 20 re f
-BT
-/F1 8.5 Tf
-0.043 0.067 0.125 rg
-306 231 Td
-(Phase 2: Growth \(M4-6\)) Tj
-/F2 9.5 Tf
-0.796 0.835 0.882 rg
--8 -32 Td
-(Launch toll-free missed-call IVR voice intake for basic feature phones and automated WhatsApp Bot integration.) Tj
-ET
-0.118 0.161 0.231 rg
-528 65 224 190 re f
-0.200 0.255 0.333 RG 1 w
-528 65 224 190 re S
-0.078 0.722 0.651 rg
-542 223 140 20 re f
-BT
-/F1 8.5 Tf
-0.043 0.067 0.125 rg
-550 231 Td
-(Phase 3: Scale \(M7-12\)) Tj
-/F2 9.5 Tf
-0.796 0.835 0.882 rg
--8 -32 Td
-(Nationwide rollout across 8 Indian languages, integrating with state labor helplines \(1800-425-388\) and e-Shram.) Tj
-ET
-endstream
+Gas1]>uTHB'Re<23):R%6epLFOhMuJ[C(T0f'/,H0e<kB$/G_)qWiJe*t5.!AD$8(]mJ)9*sW9F0<`rO".Y-+]B%lOi<%dmD1jhbLW47b2kII.@r#`;m`9.RE%Pr)D4&N^T'a=(rd\-89^^UUF.nmh7_Z=o_%R6*]hoE#;hJ(9ke'>s'tSXBD$ejJeA-;2gYsnM_&\kM>_`<K./]/B2][Pj$7k'!m/k!3gRF1W2ralKf<]1AX5W:>0YEk0687BXOV>-1EdrE:JS?eE-fM8np]TP3_Ge_CY+*%roYm;W#RIWqlFWK:ETFJG:hb`rjh2hlf/_Gn/R*92U*b4/#/cm1`T$74l8iJPBo]cKh]^3l<`A>B],JAsVrMa*l9k6E-$hfI,aSDP6kq"cj>'>ISX%T+iY,p8<:7n6m4laBgGFbm=Q25b8X9rk5:R]:i]g*fc%Oh/'>iq$M<X5T&l_>(M-Se]c0[i8nlS=lngDPF-k:@%ZT4.6)Em2>elQZf?HTcOnuTWYCc5cf53"*JaaTbXBr!/H,bpP4jnG4E[8[=<4!i?=b*C+nb8#o:PjuooE$C;HiZ%if%?lSUa7^C!Xm/4Ae^3p`H4\)nP(qhiQrR0V[UY4ZBE.b_2=U!8OTOd@0@tHNn/+9fSP/(I<VO=+C3Q!i>?tpuR6J%"XjWWZ)-u:Yi1b@3KKQ4*B"Et`hs]HBo1@lSmX@7j]u.o5L[0nH(TI.R;JThZ8#]I48;aOd<>;X3Eg:8Cnm+.$AY8FSFP_8>a]oI%^;/[*X%062L]0K9=uE]a;7%tn^IYc)7sb[)=;LQl%F_\E3QeZ37Eru.#&0NjnHp'f??_,.`a9W*:p0~>endstream
 endobj
 18 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445.5] /Contents 17 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 769
+>>
+stream
+Gatm8hf%4&&:WfG\49^/@llnKp.!ZN1neV0g%N:@)[s4ZbX)=&^[Kiq3[39lPAhYQcKG'g?g]u['HcJoq$,b0KDpZ-j,bjCKd;=f!Y8GsGDCIi+GMSUc=eFZjs#b7ct#Co":0oQ6";=0SZR#E-jWSAB,@Cr`GLCA.(J.7;$Y#m@CZ9d.#\IkCSOf_#_DJq"X7VViYVee&=ib6KAfg^)?X9u>:T-j)^KA#q]cT-4\cX+UCaWmDT_?/i'E#Md*51NY<Ui.p?_:=Ihs/dWdL5X(Du;Fg@&HY8f/<IoO4JTWmE8+k'M;#]=#9mnN"4r\.Z?aK.c;d]V(U_A>N^^fN%K0&sse2YJ;<`hFl3K^#,*M_OMb).@%)E`e4?aXU^UF?XP(M0P09BmekYLak*QjCW`eHGH,guY:YM;c:_HF%Sn?/S,V7k;!/4cqrse(AacPE\`uo=;AQranu.lf6bL>1/,l/&">MJ1MK@\[9ZOYaC5R>tar2'"Us;HCM7+sJ0(iiBguH/CP/u\7&ZoAf8FAk9F6aneD4qLZ>%qG1LiHP9\f?'j@Pbefa!el0V^1eYNZ"u(d%"uqNK(jsB\[;RHU8rn2]/%D1"Hi[)eUi&Jc0<iM7rOQj?IgHD_,cM3/ce7pPQ9eQe72[VE_BN&8#3T"@4PCGAG6'IC-Fp2nkT!=fAVYFSLG+OO_Ki@;6;,3H/rcoU^c..l<Xt%*hK-N)^PuU`XntFj'Tba1.M/c$"Y8\!<6_I+K)_lsAf><^f@<(%%<#Hi~>endstream
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1802
+>>
+stream
+Gau0C?$G!l&:O;VR$[N.egU@p!I;Qh:1t[&!><0BAW^#,K=%\^,RFAA]t9Ga$+A<S;r@X:X3p@ZSND$"O'K=\q]4cd(CPP;l&k/X+sF/QoOr55PJu3^B3oB,o;UUh_AI'mp@]H@1ah0>&%oXKaW$[#S5JJ[L-9QD%p),=gg8nB"4A^bGRiQTDD&(=+6cjqhctS99Q.)kd)BfVrc<DaSe`CpF>nY50c-/a>0P!qYA!Hk(;C`J52gqR<R5HnEr&-^)#6-)hd/k!_"[]a#\P2>*&rB,ZAmHnf-XteIci=`Pd6IPPZ+:+1?1AL),mQD1p8FS-l/7A<OSZ#AK+s=W*l],]h3"67)Z(a;(>SC<kIOC%OpmO,TY2MKY7CH?Ak.g?j_k=dMS$71iQacRL@@hq<cD6]/26"+kQemUP'd&hOrIA1C=>8^Q7bL]E\8j+//3GT^caC+>^==R$<!4SkX*@ArFbmH97VAVt4O'ZmQf!*Nf&0rkP)]#W-6o2B!)(TRZ#un%kKZR%a2MkIMabV`Ua,>aKQS!;h.F<]k#[M!0l$3%\%"<%g9<juhUqf7/D2L=/)-Q8_k\oTA81E#AERJ3%]_#')ZfR;?&ehg9tVg%13tf"?(1iL37(0;K3n1/U)F)/YABYpbOA!hEALC8lKPFN*;6nb0="`AQkU-kd?I/DB]rZXd5I+E:-_BA2^to-.*pS0hbmEY/Bi--n0.s5mJsM]uJn!rSpSYM_iP(ZnES-,bQ;l(Ap[V*K=j*U)9I%UulA!hZEoarb%G;3Z2CEs\p'[S?#q<Msm]D3uV9@N3$OB2`FUGaVYIQA\E:k,kR[<EHP<,m]\b=f&!kCN)g")=\M_!,YMd_n9FnVaqt\%(RUH'UG#+hr3C:W`adGF-a-lAb,iN&MOcP9LW_<dupU10EIs>3t`4;b!_XU.H`"d8D:EF2c+H>.`4cj,X]iI71<"K-c=kCMiC"G@nWZg]`jOZ8._UkUMpjkNEWZGppZ&(E223*28r:,Z!>hb3o?^Z"C,pl][.i8E^b]iqgu2qil($?&&QB0C1KEqp<CS`qZudX$1%LF=r_t$RD,560;l/P@c%lLikghrg?&?)A&"CKf"Dd/XN7WOXq[o-b,WE<gP?T^_TVp!/$*#?V8S++GKqE:?I'"eL-eRF`Rat3O7[.4#F,I*l]NA1[:U9n+X@C]6DmJW-&D3rl:C9`"%$Ij.AN8sOVUSWTWMX1b)1dDd#M+lL0L1!14Deh$m$d]eOW!T+E?"*T\_=j#,-^f7sJ:g\CF%?XH&"/`#@@4T[>/a@l]I?-sZ5d#s+V&,5PVCNJtradWK(s,ABrk7D^6ARj:qtB,,Q(=`"I]7HKDDkp+XL'GP$og-NRg,%j=NRTM16oNBu%QnH#^IL:BT8YnQN5\4DAV[p@M]:;7*d>lI>;URP)c8!ZLiD5^"K[P0tp*Wp!B`/s6G8Qg2^h\XcNsiq"d9Ub@5tuI'7S7H$RW:Ei&$o2Mo?_>2BCX7uJe5S!Z%DC?/`jJjXAH5Q8tQ1G%t)*_3KPg;@P3*3qkDbjgtD+nj4qr#jpFE-<OZ7T%osb+1j9J&r7%>9n41H;gI^)),21?&/e+JL+dB8M`h3:#A'IA"C`[gTGFRjREG^nY4;X'(LR\/O`pJ.ls%\QDYat7_h4L2[1^VCBI+qln4)J;VKC(_J]_3d=\97h//;*)`"%^6K;?cGtd@+KcOu,O)NQJZH&\"'oLcGWnnA@a&IH4DCO5:,K)V5`A@b5O3!k$jPH#IMS;Tk;EQ8O$'<AMCnQt!n1>61mWYL32s06HmuPdfD)~>endstream
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1717
+>>
+stream
+Gau`S;01G\&:XAWfVb%27[8W<."-,F4!D#l"NYhbj-N+oi.@aLG:->clhfL0?rLn.:=HHbK=kCDmI%I\m9W%A5(WT+$_k+?qXltD+JeOlK#ij`HpME*U[L]=UD\d8mIm4^R?tj@Y9/lC#Is)`k=;)9dj$_3_Eu(^D6-WCh2m6&>rN2ZWiaXClOR&R(t2k\k?#P['_spu%PB@<=.a0q$)5V,$Q>SL)da'=qJ,g&fl6S@`ntJ-g=l0&T3]('TWtQPpH(qP]C6iZjRpB_)^fuUFhDU/)*IW[^%L(3G017-3R=YP>gYrZ[`IO0,aKpZ2%@]%Yb*eL;K8^/WFi4GImJK/eRC".b";3S8>RE9[i8/A'/fIf5qe7Ej987?6Q=%*[C<Nc8Vc<DVma:TL==aE^0@H-V`*EM+7?rKItIH&_A-n(&lPon9&bF8K`:'d:BKKuFH6;u)Du^)k6<WW"ti8Jk'9NOlp_;1)^(>n5O<K#.CIHh%IBNIYVO]"'4%gK:cK##]6,KMa<3]m^`],AYfPqGKaVeX9^;B4Yh+RX5)_f>PK9K\9Y(OV4`^F((S#g;)O[7PiGTW[ZV690"`gPIYd0_7P=g[PG"a]h$=4Y3Otc`Wj%?@;)Wh/mM,d$Vm*]sceD;?]it/*VqpfCgrQh'`<h`t%i)JoOomhZBC*JVB)B$l$e-K3?6ur.kTY'kJ@r"f-j]7?Y.V*8UD%9(:1.0#T=fsb:'fZ%dU[e3S`@79)O]'1+2WH%t2TaVjV70F0g$N0hK)#A)c!.'0i+anlIrGSdPV@iY`/A1Zf+.6`IOh4Frb^t/.e+@)_m(Kh_TR$qLu9jd'BFbJQ<`5Q/_0OuVKJ_;RIUGo&OuM?^p63Qf[?K1GN%AaBqX(+"q/p"ma6Ou7pA0'XNDW#+*CeFCPi<^YM7Ye$V%)$Vg6)F]h\c+r$"i('o8.uF=i$K&O7/sTT,tXG`+3fq\tu\5,PlXbu\^UU7<]6.oqNL7fB1:?p*T[ShWYmXkY,-9mN^U?JX`46pmPs$gWtIZ77g,5;kBlK-g`Ne-;Xg="dRaA0RdB<g0&_Zc\qG:b5'M:IO>VQs`%s0OZLUh?oZT%M6Fi&/hO*nuf,C3D11!cn5f,,n"Gh31$\"-8?f&kE]Z+9<pWgXUakde@X$/@5A/\C0*=dq!<:a3CH^4\46Zsr*oq_pL6Ui4;S!GNHnn?0%<On%%SjuH^kY;%Jth:`%OF_k>Gp#T/fu5Bur&"k*4&W9nN#o>eo+XJJ\RC$EUHP&#MAMjpCNaRLVee#-oJ>cQp*\]KduSk0.4F0()W)K-%t5.gYpZK&3$\kjWC?.mjt^dQ)4cT2n)3^*q>2;,"Hhd[[Ed.%_l]&LJ#Xis4Q@(^1=?2A*J";#rMX5rtohKd*Cq%b_pReru?Y4-E81^#BOdJf+tZ8;RKT-fu'?s5B^PLqdl,F.=XT4[+<Vm\8Ze4BZMs(POqXfXmYC:?jbnIn+NdVgc5Sk*K]Cc,mio@pJ_8ZQYW\V&i5g7V12,R02UbWuh.XrPD%[Y>7Z[n&?+rnF9\d]6Lh_DU(c?gmND,F$=p,!>3hCfL0D4^5dsrBOD:2SXnkGV7j;Sml\1,74p;a.Eg,YY(<dn_'NA@1C)SD-)OrTl"q`.hR-sU@/q:'rm8CbkWPuX?'$b7<LX3$9,DO1bVBB7C-"p@#AQRgd7Kq]CVH"oF?<rZ(8r;DA\-O9(HVC3SrF19~>endstream
+endobj
+21 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1320
+>>
+stream
+Gatn%?$G!^&;KZF/*=!P\%%a=SNFE6VRpP5JKE,)iC:'UW7[8KbLuITG9e+4R_m/ME;2E`B]di-1Qi#'pa5,b/H@u[iPV#_EFHQ_inHZ@mpIueqJeqb9AbFGLs['[lm-\IfEXJ`pb)j+nNGl#:p$qJ&a=_=QNI,s5[s-4FgY<:G-ZYO\+t+OMokV[fer[hRSF(YIi^f2ItH)Hc!W^Qi"(e8-B#>ersnXE>09oo+3X1G-RX]j06'i!IZk?0a<a->]TD1,5q<3WlKJ7oWCG=GOp/'V.P:nLTe>Gm#nXJDW8^S]PQWIdM3Y/?7NZ[U[A'ZuZJ%Ua$7[eB3&tOto`cRaM::]8,RXJUCso0-e_0Q$?D3?5P@<gn^nd42lJ7_8]X7!=jW!aX$VECC,aX&BOHW>R)"E&$8`U))!d<!(8E/:pJho.8!Xh_]=e"R"6IG2bbi+f-K_o?-9b=!qE=A8BP_l)^B@<(/TQV<1DA8a5#M!9i&mo]FX^E_k[:L($>1T?)$rSEOKnW@m'Z"F/D,spt\ui4k<.g8'h)1Qi+3&aK_g4+S8le+F>#la_OJ&57E<0:$R<&pM;pl\=8oD,"o,Y6rS6gVk5ZI@I8717t(uS:u$e.<Yj"a#XWGH>9!uUW7Z0H/Dha#.XFO]S88a@05I7kLZHg2Ae-nA?MX9MijEo[NWR[St:j\kg#/0T;`1h9uYOa3sAluU.r%LT(H7MWW)D+@$_b8mY?_m#5^;")ZADka'*\OLHT]kL#GT3T&G*&)NImYolmmIU?MW8?2MQ[sJ'f%:=:BN]A\4r`r:;E]=TUgNiORIRk)PhD<DkcW9Kjf6Z,K!#^^0NBf:.<ZgbXesUV`;/(*V6VM;W"#]e>JP+sS*JqX;g[7A!SmE85-[`MJt;$B\-H8qVdINQ9>)/,e\@ENIl>AZ\DE\g$Z7Yf<2H(j&RU^OUR*/d`05;IAqFIS+FltRA#2%bFN90:[Bsh^a>j(u,I,O>]g6aC-_Ftk\@6!SVj[h79`\ab_M7.uqITroF2_soWeY0]40j@pk<!i9*n$Ei#CjE&m.:rTq6*#e$ZfkEIlY`sW7-_d7jEdImF1*`?b=DVe(St3I-J8[ITpJK7>O#nSF-:5bZV-o6RQ[tm*2*p_I5Og!3qB5e&\e8GAl8B3D=]FG1^(\??bT'6;>&,mF^4gQ<&37H:RBSTjQWNj%'pu?BQ^g=\<bR\Nnj`gsU:;eOBn5i\m<X$Qg=ZB:WVZ1Bmkt#nS0Y4\ujr&^'i0Bli)%\(<=NMV)K^L[C_n\RAZjR-1Tt5G_JU=$.;'O<-BI)r.Z>HW2Y;ofjP\]/'~>endstream
+endobj
+22 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1919
+>>
+stream
+Gau0C?$"^Z'Re<2\1bHe4,);k%.n+d'%4"\8K+,@lqUl?/O17ZEb.7qrq\d@%1OUp40ok^!QC5`F3d#D6U#ejq!L5hLu(RBHL?t=:p_@[e*9adV/^VJq8BI<FoprPqcJf(=RGQ8^s\0n^cl^`*g#9g>I4U.fB[XZ(&Ad?WTA9VI_/*r8W@nOmOj5+9d2V;?]QkdAor1kQA.>nMb,`H7CP3cqNYs<ZcR;E^)W,>;=le9Y:Z8?q!:B5p_BT*\*p^0!FCS#5GV=5n@RWZ0AK(PDKRO;B<5adem+-H1&d?6+r5pqR^7c;XX0qM4Xq%b1.nC^)]DI";[Kp#-50Qt(@st_@bi4CP+Tao0XP43D&-s(M]W$3W=>$&20@aEKq09mr0jt-;Ur5&-'edbJ<`:DULlC5S//;(4L\C'?=f,&,rfi`*9-^>]9`]/6[BdM=u`MuF?>7?q-0Ell;]YM*)!%WGR%Qd\@e8:^&PG4+P\dkc[KQ2K@$bDI"+BY#-EX.)Uto0o_UqdHN:1S"]hZ]FMMKn5JgD(h&;E5Y<3sOkuoU4bU2LCTlmun6OW`pB`$<O/HFZWC$N2M36Cpl@F4<A[Kcom`^.SJQ2J>Ql]K(mEP(=l4&P)84B60cjda@A)I?5'Pj\>Eac3e&6hNMZFBcPdL!l3NW=dBCYa!1_-5%Q6[Bf>D[:F9F1/14o=i=M)7O[M3bHe\:dL_=:=Vqa7<2+o?6u'4IEnNKCetDo'S6SgmBe55t)]F2,o%8OXi8C'g!flE2ZI:A$=@lV"Ykh_K[)VkQCP4NZa%Bc^)4ON.#-i;:pC3_UWS2<NJBh+#;BQl`JprAt.<?gK8kSJ/^419iQnWbV@V1@_dO;f&.@\6P;mrP6;QWlh/31Dq/70FEFC(j/L(Y!"AjQjfl;Y_F8=/Qn+rX]=Oh3#OGn0!^W<rRFUl?XpLeDD5k%pX[>%<dX!1(BpHj#'<%A":j`A#VD\=@Q12lAu+<:M$1oRMk7\5l=jSeIf7^dr,DM*4-914r\U,*T,U-snD0)JmWnHjSZ2**,2HD6cB8I664W\^0Bf_7!V"an8cL4<I=qc.VUA<lNJ:/Gbd_=@%0Yjgp<K/*C(hct#GSh#!Z^)M)J`%N:`Q"U?LT!+#PP*9qSofM2.eOk?g>r6I.(=QuS7@d-4L*X/;hff\<G*4f??*F'\Bl&8htfO4M[11Vn>Cc]g$>)2s2XfY=$jnWcNpF09E"8f]D9mB)BMcU0A%#T(cQ/1H3>eLnb7:.3C<;a8U2Dl.+D^(QAZ\r2:m2`+)9O%a(n:-X65Bs`KFE.#*DnsbPTgI-soLfDlc:V48>=%in25c:q]AfZi&l`ai];A"G?1'Amf6G's6IVbaM!H!;r/7hf/p4Ten4`qh5*q)qj:*\6#!rd^Q8uPfQ!cN1a6>lH]GNdVkGE<BLo<Z8:")+\*tJ'386$.j7?L;AW,E;?$T0A.X3uu2O?p14N?((e7n9"IM0lDU)FQK[.tgl$*C[5qB#P-T-T+s6N6QRj5aRokbgH8o-'+Cfk=ii*E;iC"_iS=b>q9dE*;uD\*/_fkD6+nMonnArVhkKM;6")jA[$-ob^IA<)bK](9]la7:RP:nmp?[d/]Z&5m@hpV7U?DI\P0Ml`Ui']#QF]lGE)#2q:*<#gKepm*]*+0SUBRGq.cGJbftD*?#T2Wri0`4qkl[/#dso3jb:52@:J!B=1e-egd<@UlL=<'EoWI@?<B@p?1(]?P*X^R,I+_5a8Gn\KC.[p4Q;BPK2u*H7t0lRedeg+1\<c<dERbf\"0,"pU4j.HgUI02[*8DA^)?7GhP%.FFbQE#1]5]d,ZJecoYd0UgBIHKYpb/pA.Q)qZKp.Mg>]<.VOsQ+\Q<eS=>1KBG_t^(To,-VJ3Fc'YM5aW""j6[BL+[)35m5F@.GU!%Sir<W~>endstream
+endobj
+23 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1312
+>>
+stream
+Gatn%?$"^Z'Sc)J/'cC7Bt(U8^YLt!-#G]=9u1+QEhh8B.+f<#AQ\ZXmu_Hh(`F__K:+\;><[@oT(=*4"FmelV^9-$!Zu;/:`GQ;W,&r*N+%rUrOSa%9\0Kp$ZRpcZQc"ETaR/^E>4!n>_b?@W;./HU3kX.V*qpRd*UFQD.@^-5Dl@'-h6kS"F'SNnP/Qdr8IVKDoif?\/Ton+GhJ<8'1BT,gVRb1GXF;moYH?HRW8lSB+/KGc*`-JPA9l3g&E(?7,rJ,\ClJCun?8XecZ\**.*t("D!DjB?DO<>k:*<jEDg4?'Y`.0hH`Y0$lo;aW!L%I9mi\7/5;LQ,9V>cO%'/DLJcHG+8i"5aR'UA\EPAd]V(]Y_cKU'M$UTc#6gq7A0*>3R$mr+NdJ:Jf_h$f(c;MX40mp&QY`qr?!=]eR]T4)^k/p=oqTW5fL(U$[);,,0uP^Kotfn_mS`0kX\2$Dq(oJsX-u0Oah>m5+l@BI=o2I66q;@=f-=hoIYoHm6?o@M]5G/"hk0Pjh8oX%)\!l?;\+2F9&bAV)1;gDXT4ZN\g#]NRV'R;O]j[SY((.*PrLB]Sfd&LN`cOp<K`[:6+)K;i[OL19VKoqGegE!XhKF6Gfl/`/o+?carHBDAmX>R',g:ph@a>4Zd2i@en'j[PQ:Jf@M3/%?;0)5\KW#d?m!?IsI$'O-rGPF^E<2hP@7X:YCSM\C[ZFaClXJi1T(\T)9.E8A)M.a8FEZfEearEYDiqh,><2g-/<.W?JISR[c;*hMlo#`RGWEAg=,bmP)S@>HR]Ohm"$0h]*Pag8=al!FX2_UP)k8=Qn6&EULH[oU_M'r/!*,<+\P#omaANjN>$O>.s9^_<c7H^lY+9WW=F=jpB!;+S'#@"HA?kHf1>QTF7q\G`![^@Ca!E!`DgIpr+V4dTSmQ8+@NT$N\[CYZroQd-uHL%+eYJg7[.EW.$?MH@\6X!M?uCNCA<+\GGb2NR[kX$R0L77&H/$sNn99Xik'ets;I*(,?e`FVhC@K"J+MgpZZ/,h\A^1%Ji4XBg[l0(l+j."<-*LCV12PU>Nm8MFt,=bN>kB(X'^\lK_]PGJ%naS@^JR*ij/-Q=-hfo)VNSI5%M;N`cRngQTKLOU<@8VWKd:;51DK:6"BFeg>jnB";f,^t5hs`1*0`@D5@X&mb_<`/0)cYtb?QH=,G^Km[1^IKXZ3&?Z1[N$e^9D_$YcCeY_/.B3L?h<:`cj3HO`:Y#;[s=g*iSYB!9Li+Zigd2nfs)eEQ;r,E>MW"=G++33h&(6b0at#"Y8Lsk]?itGe-"p(V';X_r/TJ~>endstream
+endobj
+24 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1966
+>>
+stream
+Gatm;>Bed\&:Vs/R&;S$$*NA?jNUCi_CfON31JB<ntHs%.Rp;@SLjei8!<7)\[4L)Ej6J)eu+r)Ri)gBnV??.aV*NQ%%hDC&-q2D&C9ni*^DABqf,**R@XMphndEJ_qCi2!DZpPj/<2Hh)IY\l4m>YYeuJ+<^:WR!R(1AieARgd./_)7#t]XmU/#1^0JP2_\50*@+:+]o^FhlS,R(@_rJ6c)T)fi*BcNU6i7taNsa99r7OR$&VJ6s41<mdE)$7+!jG"Hpd#_Jg]m+K^4NH\CTF_oZ%ClEPr-fuQ5)DRG[<r?;AMA.J4!MEfc#_V?IgWsK_K,lTIH\L@$2jPGfbgeAV)4dr%M=P%74=Ji$Epjg5+2fD82ine8\aN<Hn[BpU`C>,W<%&82?Q]4L=^Mb`9mO1jip`>e#:0Y#j?24u(g\ec?/<$`pKM3kc,j'At6SXt!nu;?&fuI=kCHr!u9X^*!)fUU^>S_<]nf#7o^<,7Ip!%Jne)E;p3d%1K2-b`9:OX6(1;CT(M@'QJG)]N4"ZG*Ll@ck4S?Q[3r=*'Lt=^#^`gekACbQ],Bi1C7;[1V(I!]qdJfU_mo#Al,WafTIP>^T+IO6rrf1=iWEgm!ZC'O,9af-MC1^E'eYef1,B\O01uD(hi:1]\kTGppRM]CQ>%p=A`3,-M'6)_&G&iBNHIu3s.CY]o8A,7CY?GAMMLV^(891Xm<e_H9MQ`-Lf/'T5lgj,kQaU.<)\"Z$I_&=,n%KckD+F]lFVZ7QUYnV'6T=AQIrtA.u+c6FKdYI%Pof`kUtTQD]?<(*SQ@c#n,d\)6%V^=5R&6emF)gQg1CZ><5j[sr_tlY_IHI!:p!4oqSI^2"=ui$%DXQ+%`uXr8md'nS&1;%<M(M&rV>B9lCJG=e!eXM@=MlsqMBB;e:j>-4pc>r:sM\V+C@n.9)Cmn)8^5!M_:[C!Oj2me_dcp9DR&Y`%hVEtD(:L?df`B^6A<Ji$N=KK4Wc@BYH45>IeZVO&jQ>ERWr)uP8,RiY#.E*O"iF+H:WR:c>k8Zq[!JZPi[5*/B!_$&1o%el!K$"t[WPH9QD&_=e\NmtO8H9fV[4;c^g:+%n1\L/EnfakT#-Soe(qu"Qa\\2"a@)^%>!P\e0RF,;TT,":c`L`L]e/eIiru4Q#Yie.YjqI0Yck?+::S(`=X>Cg3KWO%Pb_RR,R;Q&0U8%Sn2kEiZTOq\:*tb43o6`c%Q5)P+sH,I[h\G(dZE&jNbHM8^*=h=Y#Vj,Ad(mnjSZ#kp&?$U0;%B/R\J=>`on"X*6t^=Pe!+,8Kp3gV+B`N)UbuUQ&NPBk;f$=&R5YMZ/I)I"^Nesga8gM2!50=Z-nr*.9H+7YTlh@^e^u'9)GtHZ6f']o'Y-\*+5,1RAfBj'h&5Y'RH-T""/SRNi*T;d$/[JS/Is,:"H;Eo5gs^'?)Bf9d^;XnkGD9M<%di+YQot9GWD'Hf:i\S4Yu=!F56fcXc*C_Y>T!oTY6M2K=buaK3*#,AfVE1"pGLq>qUZ'?]@&G."-i-e2,`^QhR<)0?E+2GZXs@Y,q<8gU?V0e;K^[q[X'o(8Z5Em2sP<aNR)`LY6K"gB2UT$NJ<pp=ckSS'eG/#h,A2,q90`/`At%G;HE`Cj7S^YXk]CQIYA/jXK?VS?O#C"4K_g<$?#@QcI]F2CoJ]O[a5-bEB82l7QFdB!@R-&_rSYM*.?Ugg9^=''l04'C)Q/p3Y^7[m\aZMiS!^<\NX\"Bb6fXe^uG',8Z[7ni76Bk&l1,(lUOlE=:#C+nN&(K'Fe)X]@mQrL7j'uWsj\@tLC30(4^2!mPS,7PFDDtCS>!d$&(lom%H$-oB[pIZ!lI28O[VfOMe'Z^b;8O!d:r44o:J_kKa&,m3^`<,SnoRdS9N?-"-usJh!kNs*pG&M<[g]V\:[nfTc_<2H'=roH_3:*t>9YVD<LY51pf:7jNd&PP/<JJ.i8<N%SG`tMHUFh~>endstream
 endobj
 xref
-0 19
+0 25
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000156 00000 n 
-0000000231 00000 n 
-0000000301 00000 n 
-0000001487 00000 n 
-0000001625 00000 n 
-0000003562 00000 n 
-0000003700 00000 n 
-0000005749 00000 n 
-0000005888 00000 n 
-0000008170 00000 n 
-0000008310 00000 n 
-0000010313 00000 n 
-0000010453 00000 n 
-0000012619 00000 n 
-0000012759 00000 n 
-0000014919 00000 n 
+0000000061 00000 n 
+0000000122 00000 n 
+0000000229 00000 n 
+0000000341 00000 n 
+0000000424 00000 n 
+0000000539 00000 n 
+0000000734 00000 n 
+0000000929 00000 n 
+0000001124 00000 n 
+0000001319 00000 n 
+0000001515 00000 n 
+0000001711 00000 n 
+0000001907 00000 n 
+0000002103 00000 n 
+0000002173 00000 n 
+0000002454 00000 n 
+0000002560 00000 n 
+0000003501 00000 n 
+0000004361 00000 n 
+0000006255 00000 n 
+0000008064 00000 n 
+0000009476 00000 n 
+0000011487 00000 n 
+0000012891 00000 n 
 trailer
-<< /Size 19 /Root 1 0 R >>
+<<
+/ID 
+[<03a699e0d8fa73d8a3e7542ff0cbc1f0><03a699e0d8fa73d8a3e7542ff0cbc1f0>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 15 0 R
+/Root 14 0 R
+/Size 25
+>>
 startxref
-15059
+14949
 %%EOF
