@@ -1,0 +1,23 @@
+{
+  "name": "sutra-voice-legal-navigator",
+  "version": "1.0.0",
+  "description": "Voice-First Legal Intake & Compliance Navigator for India's 400M+ Blue-Collar & Informal Workers (Scaler Wispr Hackathon Round 2)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run-tests.js"
+  },
+  "keywords": [
+    "voice-first",
+    "wispr-flow",
+    "legal-tech",
+    "blue-collar",
+    "india",
+    "informal-workers",
+    "wage-theft",
+    "speech-to-text",
+    "nlp"
+  ],
+  "author": "Swati Gupta",
+  "license": "MIT"
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sutra – Voice-First Legal Intake for Blue-Collar Workers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="header">
+      <div class="brand">
+        <span class="logo-icon">⚖️</span>
+        <div>
+          <h1>सूत्र • Sutra</h1>
+          <p class="subtitle">आवाज़ से इंसाफ • Voice-First Legal Intake &amp; Rights Navigator</p>
+        </div>
+      </div>
+      <div class="lang-pill">Hindi • Hinglish • Bhojpuri • English</div>
+    </header>
+
+    <!-- Noise / Audio Status Banner -->
+    <div id="noiseAlert" class="noise-banner hidden">
+      ⚠️ आसपास शोर ज़्यादा है! कृपया माइक के नज़दीक होकर बोलें। (High ambient background noise detected)
+    </div>
+
+    <!-- Central Voice Activation Core -->
+    <section class="voice-hero">
+      <div class="mic-wrapper">
+        <button id="micBtn" class="mic-button" aria-label="Start Voice Recording">
+          <span class="mic-icon">🎙️</span>
+          <span class="mic-pulse"></span>
+        </button>
+      </div>
+      <p id="voiceStatus" class="voice-instruction">बोलने के लिए माइक दबाएं (Tap to Speak Your Dispute)</p>
+      
+      <!-- Audio Waveform Animation -->
+      <div id="waveform" class="waveform hidden">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <!-- Quick Demo Preset Scenarios for Judges -->
+      <div class="presets-section">
+        <p class="presets-title">💡 त्वरित परीक्षण परिदृश्य (Quick Test Scenarios):</p>
+        <div class="preset-buttons">
+          <button type="button" class="preset-btn" data-text="Factory ke supervisor ne pichle 15 din ka 8,000 rupaye rokk liya aur maangne par dhamki de kar nikaal diya.">
+            🏭 फ़ैक्ट्री वेतन चोरी (₹8,000 Withheld + Threatened)
+          </button>
+          <button type="button" class="preset-btn" data-text="Construction site thekedar ne 2 mahine ka 24000 pagar nahi diya aur bolta hai police bulaunga.">
+            🏗️ ठेकेदार निर्माण बकाया (₹24,000 Construction Dispute)
+          </button>
+          <button type="button" class="preset-btn" data-text="Roz 12 ghante double duty karwate hain warehouse mein, overtime ka paisa ek rupaya nahi diya.">
+            📦 वेयरहाउस ओवरटाइम (Unpaid Overtime Wages)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real-time Spoken Transcript Card -->
+    <section class="card transcript-card">
+      <h2>🗣️ आपकी आवाज़ (Live Spoken Intake)</h2>
+      <div id="transcriptBox" class="transcript-box">
+        "माइक दबाकर अपनी समस्या बताएं, जैसे: 'सुपरवाइज़र ने 15 दिन का 8000 रुपये रोक लिया...'"
+      </div>
+    </section>
+
+    <!-- Dynamic Extracted Facts Card -->
+    <section class="card facts-card">
+      <h2>📋 निकाले गए कानूनी तथ्य (Extracted Legal Metadata)</h2>
+      <div class="facts-grid">
+        <div class="fact-item">
+          <span class="fact-label">प्रतिवादी (Employer / Supervisor):</span>
+          <span id="factEmployer" class="fact-val">—</span>
+        </div>
+        <div class="fact-item highlight">
+          <span class="fact-label">बकाया राशि (Withheld Amount):</span>
+          <span id="factAmount" class="fact-val">—</span>
+        </div>
+        <div class="fact-item">
+          <span class="fact-label">अवधि (Unpaid Duration):</span>
+          <span id="factDuration" class="fact-val">—</span>
+        </div>
+        <div class="fact-item">
+          <span class="fact-label">कार्यस्थल (Worksite):</span>
+          <span id="factWorkplace" class="fact-val">—</span>
+        </div>
+      </div>
+      <div class="legal-badge-container">
+        <span class="badge-title">कानूनी धारा (Statutory Law Mapped):</span>
+        <span id="factLegalAct" class="legal-badge">The Payment of Wages Act, 1936 (Sec 15)</span>
+      </div>
+    </section>
+
+    <!-- Split-Screen Notice Preview & Dispatch -->
+    <section class="card notice-card">
+      <div class="notice-header">
+        <h2>📄 तैयार वैधानिक कानूनी नोटिस (Statutory Notice Preview)</h2>
+        <div class="tab-toggles">
+          <button id="tabVernacular" class="toggle-btn active">हिंदी (Vernacular)</button>
+          <button id="tabEnglish" class="toggle-btn">Formal English Legal</button>
+        </div>
+      </div>
+      
+      <div id="noticeDisplay" class="notice-text">
+        कृपया माइक दबाकर अपनी शिकायत बोलें। आपका कानूनी नोटिस यहाँ तुरंत स्वतः तैयार हो जाएगा।
+      </div>
+
+      <div class="action-buttons">
+        <button id="whatsappBtn" class="btn btn-whatsapp">
+          <span>📲 WhatsApp पर भेजें (Dispatch Notice)</span>
+        </button>
+        <button id="audioReadoutBtn" class="btn btn-secondary">
+          <span>🔊 नोटिस बोलकर सुनाएं (Read Aloud)</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Footer with Wispr & Hackathon credits -->
+    <footer class="footer">
+      <p>सूत्र (Sutra) • Powered by <strong>WisprFlow Speech AI</strong> &amp; Statutory Labor Law Knowledge Graph</p>
+      <p>Built for Scaler Wispr Hackathon Round 2: Everyday Access For All</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

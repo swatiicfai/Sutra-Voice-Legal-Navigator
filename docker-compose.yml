@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  sutra-app:
+    build: .
+    container_name: sutra-voice-navigator
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - NODE_ENV=production
+    restart: unless-stopped

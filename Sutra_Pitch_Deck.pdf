@@ -1,0 +1,324 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R] /Count 7 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 662 >>
+stream
+BT
+/F1 20 Tf
+40 540 Td
+(SUTRA: Voice-First Legal Intake & Compliance Navigator) Tj
+0 -24 Td
+/F2 12 Tf
+(Scaler Wispr Hackathon 2026 " Round 2 Pitch Deck) Tj
+0 -32 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Track: Everyday Access For All / Livelihoods & Small Business) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Target: India's 400M+ Blue-Collar & Informal Sector Workers) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Core Mission: Democratizing statutory wage rights and legal notice dispatch through natural voice.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Presenter: Swati Gupta) Tj
+0 -22 Td
+/F2 9 Tf
+0 -40 Td
+(Sutra " Scaler Wispr Hackathon Round 2 Build " Slide 1 of 7) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 5 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 849 >>
+stream
+BT
+/F1 20 Tf
+40 540 Td
+(1. The Problem: The Invisible Epidemic of Wage Theft) Tj
+0 -24 Td
+/F2 12 Tf
+(Over 90% of blue-collar wage disputes go unreported in India) Tj
+0 -32 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(400M+ informal laborers face routine wage cuts, delayed payments, and arbitrary termination.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Statutory grievance portals \(Samadhan, e-Shram\) are locked behind dense English legalese and complex web forms.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Blue-collar workers face severe digital and literacy barriers, making typed legal claims impossible.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(High cost of private lawyers and fear of employer intimidation force workers to forfeit rightfully earned wages.) Tj
+0 -22 Td
+/F2 9 Tf
+0 -40 Td
+(Sutra " Scaler Wispr Hackathon Round 2 Build " Slide 2 of 7) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 7 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+9 0 obj
+<< /Length 800 >>
+stream
+BT
+/F1 20 Tf
+40 540 Td
+(2. Target Users: Who Has It, Where, and How Often) Tj
+0 -24 Td
+/F2 12 Tf
+(Tailored for the backbone of India's economy) Tj
+0 -32 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Factory Hands & Micro-Manufacturing Laborers: Arbitrary salary deductions upon cycle end.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Daily-Wage Construction Workers: Unpaid overtime and sudden termination without statutory notice.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Gig Delivery Partners & Transport Drivers: Withheld fuel incentives and disputable payout deductions.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Domestic Help & Security Guards: Zero employment contracts, verbal intimidation when demanding dues.) Tj
+0 -22 Td
+/F2 9 Tf
+0 -40 Td
+(Sutra " Scaler Wispr Hackathon Round 2 Build " Slide 3 of 7) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 9 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+11 0 obj
+<< /Length 873 >>
+stream
+BT
+/F1 20 Tf
+40 540 Td
+(3. The Voice-First Product: Why Voice is the Core Interface) Tj
+0 -24 Td
+/F2 12 Tf
+(Zero typing, zero complex navigation  powered by WisprFlow) Tj
+0 -32 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Spoken Vernacular Intake: Workers speak naturally in conversational Hindi, Hinglish, Bhojpuri, or Tamil.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Acoustic Noise Resilience: Built-in ambient noise detection calibrated for loud factories, traffic, and job sites.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Live Intent & Entity Extraction: Automatically parses Employer, Withheld Amount \(INR\), Duration, and Site.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Clarifying Audio Prompts: If details are missing, gentle voice prompts clarify: 'Kitne rupaye ka bakaya hai?') Tj
+0 -22 Td
+/F2 9 Tf
+0 -40 Td
+(Sutra " Scaler Wispr Hackathon Round 2 Build " Slide 4 of 7) Tj
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 11 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 998 >>
+stream
+BT
+/F1 20 Tf
+40 540 Td
+(4. Statutory Labor Law Engine & Formal Notice Generation) Tj
+0 -24 Td
+/F2 12 Tf
+(Translating conversational speech into enforceable legal notices) Tj
+0 -32 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(The Payment of Wages Act, 1936 \(Sec 15\): Up to 10x statutory compensation for delayed or deducted pay.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(The Minimum Wages Act, 1948 \(Sec 20\): Recovery of wage discrepancies and statutory penalties.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(The Industrial Disputes Act, 1947 \(Sec 25F\): 1-month notice and retrenchment compensation for arbitrary firings.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Instant Bilingual Notices: One-tap auto-drafted notices in Hindi and formal English.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Instant Dispatch: Single-click dispatch to the employer via WhatsApp and District Legal Services Authorities \(DLSA\).) Tj
+0 -22 Td
+/F2 9 Tf
+0 -40 Td
+(Sutra " Scaler Wispr Hackathon Round 2 Build " Slide 5 of 7) Tj
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 13 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+15 0 obj
+<< /Length 792 >>
+stream
+BT
+/F1 20 Tf
+40 540 Td
+(5. Measurable Impact: Key Targets & Success Metrics) Tj
+0 -24 Td
+/F2 12 Tf
+(Creating tangible economic justice through technology) Tj
+0 -32 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(35% Wage Recovery Rate: Resolving disputes within 14 days without protracted litigation.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(80%+ Intake Completion: Successful voice intake and notice generation on the first attempt.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(INR 50 Lakh+ Capital Restored: Recovering withheld wages for informal workers within 6-month pilot.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Institutional Leverage: Restores negotiation power symmetry without requiring lawyer fees.) Tj
+0 -22 Td
+/F2 9 Tf
+0 -40 Td
+(Sutra " Scaler Wispr Hackathon Round 2 Build " Slide 6 of 7) Tj
+ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 15 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+17 0 obj
+<< /Length 855 >>
+stream
+BT
+/F1 20 Tf
+40 540 Td
+(6. Key Risks, Mitigation & Launch Roadmap) Tj
+0 -24 Td
+/F2 12 Tf
+(Ensuring worker safety and nationwide institutional scalability) Tj
+0 -32 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Risk: Employer retaliation and informal blacklisting upon receiving a notice.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Mitigation: Direct partnership with District Legal Services Authorities \(DLSA\) and grassroots unions for institutional backing.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Phase 1 \(Months 1-3\): Pilot with 5,000 workers across Okhla \(Delhi\) and Peenya \(Bengaluru\) industrial clusters.) Tj
+0 -22 Td
+/F1 11 Tf
+(" ) Tj
+/F2 11 Tf
+(Phase 2 \(Months 4-6\): Integration with state labor helplines, WhatsApp chatbot interface, and e-Shram API.) Tj
+0 -22 Td
+/F2 9 Tf
+0 -40 Td
+(Sutra " Scaler Wispr Hackathon Round 2 Build " Slide 7 of 7) Tj
+ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Contents 17 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000156 00000 n 
+0000000231 00000 n 
+0000000301 00000 n 
+0000001014 00000 n 
+0000001150 00000 n 
+0000002050 00000 n 
+0000002186 00000 n 
+0000003037 00000 n 
+0000003174 00000 n 
+0000004099 00000 n 
+0000004237 00000 n 
+0000005287 00000 n 
+0000005425 00000 n 
+0000006269 00000 n 
+0000006407 00000 n 
+0000007314 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R >>
+startxref
+7452
+%%EOF
