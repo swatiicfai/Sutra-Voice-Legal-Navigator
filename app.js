@@ -116,29 +116,47 @@ document.addEventListener('DOMContentLoaded', () => {
   // Client-side fallback legal engine for zero-server / GitHub Pages static preview
   function processLocally(text) {
     const lower = (text || '').toLowerCase();
-    let withheldAmount = 8000;
+    let withheldAmount = null;
     const hazarMatch = text.match(/([0-9]+)\s*(?:hazaar|hazar|k)\b/i);
-    const rupeeMatch = text.match(/(?:rs\.?|inr|₹)?\s*([0-9]{1,3}(?:,[0-9]{3})+|[0-9]+)\s*(?:rupaye|rupees|rs)?/i);
+    const rupeeMatch = text.match(/(?:rs\.?|inr|₹)\s*([0-9]{1,3}(?:,[0-9]{3})+|[0-9]+)/i) ||
+                       text.match(/([0-9]{1,3}(?:,[0-9]{3})+|[0-9]+)\s*(?:rupaye|rupees|rs|paisa)/i);
+    const commaMatch = text.match(/\b([0-9]{1,3}(?:,[0-9]{3})+)\b/);
+    const standaloneMatch = text.match(/\b([1-9][0-9]{2,})\b(?!\s*(?:din|days|mahina|mahine|hafte|ghante|hours))/i);
+
     if (hazarMatch && hazarMatch[1]) withheldAmount = parseInt(hazarMatch[1], 10) * 1000;
     else if (rupeeMatch && rupeeMatch[1]) withheldAmount = parseInt(rupeeMatch[1].replace(/,/g, ''), 10);
+    else if (commaMatch && commaMatch[1]) withheldAmount = parseInt(commaMatch[1].replace(/,/g, ''), 10);
+    else if (standaloneMatch && standaloneMatch[1]) withheldAmount = parseInt(standaloneMatch[1], 10);
+    else if (/overtime/i.test(lower)) withheldAmount = 'Overtime Arrears (Double Rate)';
+    else withheldAmount = 8000;
 
-    let daysUnpaid = 15;
+    let daysUnpaid = '15 दिन (Days)';
     const daysMatch = text.match(/([0-9]+)\s*(?:din|days|mahina|mahine|hafte)/i);
     if (daysMatch && daysMatch[1]) {
       const num = parseInt(daysMatch[1], 10);
-      daysUnpaid = /mahina|mahine/i.test(daysMatch[0]) ? num * 30 : (/hafte/i.test(daysMatch[0]) ? num * 7 : num);
+      daysUnpaid = `${/mahina|mahine/i.test(daysMatch[0]) ? num * 30 : (/hafte/i.test(daysMatch[0]) ? num * 7 : num)} दिन (Days)`;
+    } else if (/overtime/i.test(lower)) {
+      daysUnpaid = 'Ongoing Period (निरंतर अवधि)';
     }
 
     let employerName = 'Factory Supervisor';
     if (/thekedar|contractor/i.test(lower)) employerName = 'Labor Contractor / Thekedar';
     else if (/malik|owner/i.test(lower)) employerName = 'Establishment Owner / Malik';
+    else if (/warehouse|godown/i.test(lower)) employerName = 'Warehouse Manager / Incharge';
 
     let workplace = 'Industrial Factory Unit';
     if (/site|construction/i.test(lower)) workplace = 'Construction Job Site';
     else if (/warehouse|godown/i.test(lower)) workplace = 'Logistics Warehouse';
 
-    const actName = 'The Payment of Wages Act, 1936';
-    const section = 'Section 15(2)';
+    let actName = 'The Payment of Wages Act, 1936';
+    let section = 'Section 15(2)';
+
+    if (/overtime/i.test(lower)) {
+      actName = 'The Factories Act, 1948';
+      section = 'Section 59 (Overtime Double Rate)';
+    }
+
+    const formattedAmount = typeof withheldAmount === 'number' ? `₹${withheldAmount.toLocaleString('en-IN')}` : withheldAmount;
 
     return {
       facts: {
@@ -150,8 +168,8 @@ document.addEventListener('DOMContentLoaded', () => {
       },
       violations: [{ actName, section }],
       notice: {
-        englishNotice: `FORMAL STATUTORY NOTICE OF DEMAND FOR ARREARS OF WAGES\nIssued under ${actName} (${section})\n\nTo:\n${employerName}\nWorksite: ${workplace}\n\nSUB: DEMAND FOR IMMEDIATE RELEASE OF WITHHELD WAGES: ₹${withheldAmount.toLocaleString('en-IN')}\n\nPlease take notice that non-payment of earned wages constitutes a statutory violation under Section 15 of ${actName}. You are hereby called upon to disburse the outstanding sum within seven (7) days, failing which formal legal proceedings before the Labour Commissioner and DLSA shall be initiated at your cost.\n\nYours faithfully,\nAggrieved Worker`,
-        vernacularNotice: `औपचारिक कानूनी सूचना (वेतन भुगतान की मांग)\nअधिनियम: ${actName} (धारा 15)\n\nसेवा में:\n${employerName}\nकार्यस्थल: ${workplace}\n\nविषय: बकाये वेतन ₹${withheldAmount.toLocaleString('en-IN')} के भुगतान बाबत।\n\nमहोदय,\nपिछले ${daysUnpaid} दिनों का मेरा कुल बकाया वेतन ₹${withheldAmount.toLocaleString('en-IN')} आपके द्वारा रोका गया है। कृपया 7 दिनों के भीतर पूर्ण भुगतान करें, अन्यथा श्रम आयुक्त एवं जिला विधिक सेवा प्राधिकरण (DLSA) में वैधानिक शिकायत दर्ज कराई जाएगी।\n\nभवदीय,\nपीड़ित श्रमिक`
+        englishNotice: `FORMAL STATUTORY NOTICE OF DEMAND FOR ARREARS OF WAGES\nIssued under ${actName} (${section})\n\nTo:\n${employerName}\nWorksite: ${workplace}\n\nSUB: DEMAND FOR IMMEDIATE RELEASE OF WITHHELD STATUTORY DUES (${formattedAmount})\n\nPlease take notice that non-payment of legitimate earned wages/overtime constitutes a statutory violation under ${actName}. You are hereby called upon to disburse the outstanding sum within seven (7) days, failing which formal legal proceedings before the Labour Commissioner and DLSA shall be initiated at your cost.\n\nYours faithfully,\nAggrieved Worker`,
+        vernacularNotice: `औपचारिक कानूनी सूचना (वेतन / ओवरटाइम भुगतान की मांग)\nअधिनियम: ${actName} (${section})\n\nसेवा में:\n${employerName}\nकार्यस्थल: ${workplace}\n\nविषय: बकाये राशि (${formattedAmount}) के तत्काल भुगतान बाबत।\n\nमहोदय,\nमेरा वैध बकाया वेतन एवं ओवरटाइम कार्य का भुगतान (${formattedAmount}) आपके द्वारा रोका गया है। कृपया 7 दिनों के भीतर इसका पूर्ण भुगतान करें, अन्यथा श्रम आयुक्त एवं जिला विधिक सेवा प्राधिकरण (DLSA) में वैधानिक शिकायत दर्ज कराई जाएगी।\n\nभवदीय,\nपीड़ित श्रमिक`
       }
     };
   }

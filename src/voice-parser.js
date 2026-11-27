@@ -41,8 +41,8 @@ function parseVoiceInput(spokenText) {
   } else if (commaNumberMatch && commaNumberMatch[1]) {
     withheldAmount = parseInt(commaNumberMatch[1].replace(/,/g, ''), 10);
   } else {
-    // Standalone number with 3 or more digits that is not followed by days/months
-    const standaloneMatch = text.match(/\b([1-9][0-9]{2,})\b(?!\s*(?:din|days|mahina|mahine|month|hafte|week))/i);
+    // Standalone number with 3 or more digits that is NOT followed by days/months/hours
+    const standaloneMatch = text.match(/\b([1-9][0-9]{2,})\b(?!\s*(?:din|days|mahina|mahine|month|hafte|week|ghante|ghanta|hours|hour))/i);
     if (standaloneMatch && standaloneMatch[1]) {
       withheldAmount = parseInt(standaloneMatch[1], 10);
     }
