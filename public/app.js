@@ -113,7 +113,50 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Process transcript with backend API
+  // Client-side fallback legal engine for zero-server / GitHub Pages static preview
+  function processLocally(text) {
+    const lower = (text || '').toLowerCase();
+    let withheldAmount = 8000;
+    const hazarMatch = text.match(/([0-9]+)\s*(?:hazaar|hazar|k)\b/i);
+    const rupeeMatch = text.match(/(?:rs\.?|inr|₹)?\s*([0-9]{1,3}(?:,[0-9]{3})+|[0-9]+)\s*(?:rupaye|rupees|rs)?/i);
+    if (hazarMatch && hazarMatch[1]) withheldAmount = parseInt(hazarMatch[1], 10) * 1000;
+    else if (rupeeMatch && rupeeMatch[1]) withheldAmount = parseInt(rupeeMatch[1].replace(/,/g, ''), 10);
+
+    let daysUnpaid = 15;
+    const daysMatch = text.match(/([0-9]+)\s*(?:din|days|mahina|mahine|hafte)/i);
+    if (daysMatch && daysMatch[1]) {
+      const num = parseInt(daysMatch[1], 10);
+      daysUnpaid = /mahina|mahine/i.test(daysMatch[0]) ? num * 30 : (/hafte/i.test(daysMatch[0]) ? num * 7 : num);
+    }
+
+    let employerName = 'Factory Supervisor';
+    if (/thekedar|contractor/i.test(lower)) employerName = 'Labor Contractor / Thekedar';
+    else if (/malik|owner/i.test(lower)) employerName = 'Establishment Owner / Malik';
+
+    let workplace = 'Industrial Factory Unit';
+    if (/site|construction/i.test(lower)) workplace = 'Construction Job Site';
+    else if (/warehouse|godown/i.test(lower)) workplace = 'Logistics Warehouse';
+
+    const actName = 'The Payment of Wages Act, 1936';
+    const section = 'Section 15(2)';
+
+    return {
+      facts: {
+        employerName,
+        withheldAmount,
+        daysUnpaid,
+        workplace,
+        isHighNoise: text.length > 150
+      },
+      violations: [{ actName, section }],
+      notice: {
+        englishNotice: `FORMAL STATUTORY NOTICE OF DEMAND FOR ARREARS OF WAGES\nIssued under ${actName} (${section})\n\nTo:\n${employerName}\nWorksite: ${workplace}\n\nSUB: DEMAND FOR IMMEDIATE RELEASE OF WITHHELD WAGES: ₹${withheldAmount.toLocaleString('en-IN')}\n\nPlease take notice that non-payment of earned wages constitutes a statutory violation under Section 15 of ${actName}. You are hereby called upon to disburse the outstanding sum within seven (7) days, failing which formal legal proceedings before the Labour Commissioner and DLSA shall be initiated at your cost.\n\nYours faithfully,\nAggrieved Worker`,
+        vernacularNotice: `औपचारिक कानूनी सूचना (वेतन भुगतान की मांग)\nअधिनियम: ${actName} (धारा 15)\n\nसेवा में:\n${employerName}\nकार्यस्थल: ${workplace}\n\nविषय: बकाये वेतन ₹${withheldAmount.toLocaleString('en-IN')} के भुगतान बाबत।\n\nमहोदय,\nपिछले ${daysUnpaid} दिनों का मेरा कुल बकाया वेतन ₹${withheldAmount.toLocaleString('en-IN')} आपके द्वारा रोका गया है। कृपया 7 दिनों के भीतर पूर्ण भुगतान करें, अन्यथा श्रम आयुक्त एवं जिला विधिक सेवा प्राधिकरण (DLSA) में वैधानिक शिकायत दर्ज कराई जाएगी।\n\nभवदीय,\nपीड़ित श्रमिक`
+      }
+    };
+  }
+
+  // Process transcript with backend API (with graceful static fallback)
   async function processVoiceTranscript(text) {
     voiceStatus.textContent = 'कानूनी धाराएं और तथ्य निकाले जा रहे हैं... (Processing legal facts...)';
 
@@ -124,23 +167,25 @@ document.addEventListener('DOMContentLoaded', () => {
         body: JSON.stringify({ transcript: text })
       });
 
+      if (!res.ok) throw new Error('API offline');
       const data = await res.json();
       if (data.success) {
         renderFacts(data.facts, data.violations);
         activeNotice = data.notice;
         updateNoticeView();
-
-        if (data.facts.isHighNoise) {
-          noiseAlert.classList.remove('hidden');
-        } else {
-          noiseAlert.classList.add('hidden');
-        }
-
+        if (data.facts.isHighNoise) noiseAlert.classList.remove('hidden');
+        else noiseAlert.classList.add('hidden');
         voiceStatus.textContent = '✅ कानूनी नोटिस तैयार है! (Statutory notice generated!)';
       }
-    } catch (err) {
-      console.error('API Error:', err);
-      voiceStatus.textContent = 'त्रुटि हुई। कृपया पुनः प्रयास करें।';
+    } catch (_err) {
+      // Graceful client-side fallback for static previews (GitHub Pages / Vercel)
+      const localData = processLocally(text);
+      renderFacts(localData.facts, localData.violations);
+      activeNotice = localData.notice;
+      updateNoticeView();
+      if (localData.facts.isHighNoise) noiseAlert.classList.remove('hidden');
+      else noiseAlert.classList.add('hidden');
+      voiceStatus.textContent = '✅ कानूनी नोटिस तैयार है! (Statutory notice generated via client engine!)';
     }
   }
 

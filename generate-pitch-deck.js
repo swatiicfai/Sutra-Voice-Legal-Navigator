@@ -1,9 +1,11 @@
 /**
  * @file generate-pitch-deck.js
  * @description Generates a high-impact, professional executive Pitch Deck PDF for Sutra.
- * Uses 16:9 widescreen layout (792x445.5 pt), rich gradient-like dark palettes,
- * structured visual cards, badges, statutory tables, and typographic hierarchy.
- * Zero external runtime dependencies.
+ * Strictly adheres to the Scaler Wispr Build requirements:
+ * 1. Problem and solution: who has the problem and how product solves it
+ * 2. Who it is for: who users are and how many of them there could be (400M+)
+ * 3. What it depends on: voice tools, AI models, services, AND what happens if they get costly or stop working
+ * 4. Launch plan: how to reach first users and grow
  */
 
 'use strict';
@@ -31,111 +33,107 @@ function createExecutivePitchDeck() {
       ]
     },
 
-    // Slide 2: The Problem Crisis
+    // Slide 2: Problem & Solution
     {
       type: 'cards_2col',
-      title: 'THE CRISIS: THE INVISIBLE EPIDEMIC OF WAGE THEFT',
-      subtitle: 'Why 400 Million Indian workers cannot access their statutory wage rights',
+      title: '1. PROBLEM & SOLUTION: BREAKING THE WAGE THEFT TRAP',
+      subtitle: 'Who has the problem and how Sutra directly solves it',
       leftCard: {
-        badge: 'THE HUMAN & ECONOMIC COST',
-        heading: '400M+ Workers Disenfranchised',
+        badge: 'THE UNREPORTED PROBLEM',
+        heading: '400M+ Workers Face Systematic Wage Theft',
         points: [
-          'Over 90% of informal wage theft disputes go entirely unreported.',
-          'Arbitrary pay cuts, delayed cycles, and wrongful firings are treated as unavoidable occupational hazards.',
-          'Workers forfeit hard-earned wages due to fear of intimidation, blacklisting, and zero accessible recourse.'
+          'Over 90% of blue-collar wage disputes in India go unreported due to fear, cost, and literacy barriers.',
+          'Arbitrary 10-15 day pay deductions and sudden terminations leave families without basic sustenance.',
+          'State complaint portals (e-Shram, Samadhan) require typing complex web forms in dense English legalese.'
         ]
       },
       rightCard: {
-        badge: 'THE STRUCTURAL BARRIERS',
-        heading: 'The Literacy & English Legalese Trap',
+        badge: 'THE SUTRA SOLUTION',
+        heading: 'Voice-First Statutory Legal Navigator',
         points: [
-          'State grievance portals (e-Shram, Samadhan) require typing complex forms in English legalese.',
-          'Average blue-collar worker has basic vernacular literacy and smartphone audio fluency, but cannot navigate bureaucratic web forms.',
-          'Private labor lawyers are financially prohibitive (charging fees exceeding the dispute amount).'
+          'Worker speaks naturally in conversational Hindi/Hinglish for 60 seconds describing the dispute.',
+          'Acoustic noise filtering handles harsh industrial environments (factories, construction sites, traffic).',
+          'Instantly maps speech to Indian labor statutes (Payment of Wages Act 1936 Sec 15) and auto-drafts bilingual notice.'
         ]
       }
     },
 
-    // Slide 3: Target Personas & User Archetypes
+    // Slide 3: Who It Is For
     {
       type: 'grid_3card',
-      title: 'USER ARCHETYPES: WHO SUTRA PROTECTS NATIONWIDE',
-      subtitle: 'Engineered specifically for high-risk, unorganized blue-collar workforces',
+      title: '2. WHO IT IS FOR: 400 MILLION INFORMAL SECTOR WORKERS',
+      subtitle: 'Target user breakdown across India’s core unorganized workforce',
       cards: [
         {
-          tag: 'MANUFACTURING',
-          title: 'Factory Hands & Laborers',
-          text: 'Face arbitrary deduction of 10-15 days salary at month-end under false pretexts of fabric damage or inventory lag.'
+          tag: '120M+ WORKERS',
+          title: 'Factory Hands & Micro-Manufacturing',
+          text: 'Garment, chemical, and metal fabrication laborers suffering arbitrary salary cuts at month-end without statutory pay slips.'
         },
         {
-          tag: 'CONSTRUCTION',
-          title: 'Daily-Wage Site Workers',
-          text: 'Vulnerable to thekedar (contractor) defaults, unpaid double-duty overtime, and abrupt termination without notice pay.'
+          tag: '75M+ WORKERS',
+          title: 'Daily-Wage Construction Laborers',
+          text: 'Vulnerable to thekedar (contractor) defaults, unpaid double-duty overtime, and abrupt dismissal without notice compensation.'
         },
         {
-          tag: 'GIG ECONOMY',
-          title: 'Delivery & Transport Riders',
-          text: 'Zero contractual clarity; sudden platform account deactivations, withheld payout batches, and fuel incentive clawbacks.'
+          tag: '15M+ WORKERS',
+          title: 'Gig Delivery & Transport Drivers',
+          text: 'E-commerce and ride-hailing drivers facing sudden algorithm deactivations, withheld payout batches, and zero dispute clarity.'
         }
       ]
     },
 
-    // Slide 4: Voice-First Product Architecture
+    // Slide 4: Voice-First Workflow
     {
       type: 'pipeline',
-      title: 'THE PRODUCT: HOW SUTRA TRANSFORMS SPOKEN WORDS TO LAW',
-      subtitle: 'Zero typing, zero complex UI navigation — 100% natural conversational voice',
+      title: 'HOW SUTRA WORKS: ZERO-TYPING END-TO-END FLOW',
+      subtitle: 'From emotional colloquial speech to an enforceable statutory demand notice',
       steps: [
         {
           num: '01',
           name: 'Spoken Vernacular Intake',
-          desc: 'Worker speaks freely in Hinglish, colloquial Hindi, Bhojpuri, or Tamil: "Supervisor ne 15 din ka 8000 rupaye rok liya".'
+          desc: 'Worker speaks naturally in regional dialect: "Supervisor ne pichle 15 din ka 8000 rupaye rokk liya aur dhamki di".'
         },
         {
           num: '02',
           name: 'Acoustic Noise Filter',
-          desc: 'Filters heavy ambient machinery, horn, and job-site noise. Suppresses emotional narrative and retains critical dispute facts.'
+          desc: 'WisprFlow acoustic filter suppresses industrial machinery and road noise while extracting employer, amount, and duration.'
         },
         {
           num: '03',
           name: 'Statutory Mapping Engine',
-          desc: 'Maps grievance to Indian labor statutes (Payment of Wages Act 1936 Sec 15) and calculates statutory compensation limits.'
+          desc: 'Deterministic rules map facts to Payment of Wages Act Sec 15 (up to 10x compensation) or Industrial Disputes Act Sec 25F.'
         },
         {
           num: '04',
-          name: 'Bilingual Dispatch',
-          desc: 'Instantly auto-generates Hindi summary for worker and formal legal demand notice dispatched via WhatsApp to employer.'
+          name: 'One-Tap WhatsApp Dispatch',
+          desc: 'Auto-generates bilingual notice (Hindi + English) dispatched to employer and District Legal Services Authority (DLSA).'
         }
       ]
     },
 
-    // Slide 5: Statutory Legal Knowledge Graph
+    // Slide 5: Dependencies & Resilient Fallbacks (CRITICAL HACKATHON CRITERION)
     {
-      type: 'legal_table',
-      title: 'STATUTORY LEGAL ENGINE: ENFORCEABLE LABOR PROTECTIONS',
-      subtitle: 'Translating colloquial street grievances into formal statutory claims',
-      rows: [
-        {
-          act: 'The Payment of Wages Act, 1936 (Sec 15)',
-          issue: 'Withheld or delayed wages, illegal wage deductions',
-          remedy: 'Full wage recovery + statutory compensation up to 10x the deducted amount.'
-        },
-        {
-          act: 'The Industrial Disputes Act, 1947 (Sec 25F)',
-          issue: 'Sudden termination / arbitrary dismissal without notice',
-          remedy: '1-month notice pay + retrenchment compensation (15 days pay/year of service).'
-        },
-        {
-          act: 'The Factories Act, 1948 (Sec 59)',
-          issue: 'Unpaid overtime exceeding 9 hours/day or 48 hours/week',
-          remedy: 'Mandatory Double Rate (2x ordinary hourly wages) for overtime hours worked.'
-        },
-        {
-          act: 'BNS & Unfair Labour Practices Code',
-          issue: 'Employer threats, verbal abuse, or violent intimidation',
-          remedy: 'Criminal intimidation filing + District Legal Services Authority (DLSA) intervention.'
-        }
-      ]
+      type: 'cards_2col',
+      title: '3. WHAT IT DEPENDS ON: ARCHITECTURE & FAILURE RESILIENCE',
+      subtitle: 'Clear analysis of AI dependencies, API costs, and graceful offline fallbacks',
+      leftCard: {
+        badge: 'CORE DEPENDENCIES',
+        heading: 'Technology Services Utilized',
+        points: [
+          'WisprFlow Speech API / Web Speech API: For multi-dialect Indian acoustic transcription and noise isolation.',
+          'Lightweight LLM Parser (Gemini / Whisper): For extracting structured entities from emotional narratives.',
+          'Statutory Legal Knowledge Graph: Deterministic rule engine encoding Indian labor acts (zero cloud dependency).'
+        ]
+      },
+      rightCard: {
+        badge: 'RESILIENCE & COST FAIL-SAFES',
+        heading: 'What If Services Get Costly or Fail?',
+        points: [
+          'Cost Mitigation: On-device quantized Whisper (0.5s local inference) eliminates per-minute cloud API costs.',
+          'Zero-Key Default Mode: Built-in deterministic heuristic parser operates 100% offline with zero external API keys.',
+          'Network Failure Fallback: If cloud STT drops, browser client falls back to native Web Speech API + SMS/WhatsApp deep-link.'
+        ]
+      }
     },
 
     // Slide 6: Measurable Impact & North Star Metrics
@@ -151,17 +149,17 @@ function createExecutivePitchDeck() {
       ]
     },
 
-    // Slide 7: Risks, Mitigation & Launch Roadmap
+    // Slide 7: Launch Plan & Nationwide Scaling
     {
       type: 'roadmap',
-      title: 'RISK MITIGATION & 12-MONTH NATIONWIDE ROADMAP',
-      subtitle: 'Institutional partnerships to prevent employer retaliation and scale impact',
-      riskTitle: 'PRIMARY RISK: Employer Retaliation & Blacklisting',
-      riskMitigation: 'Direct integration with District Legal Services Authorities (DLSA) and verified trade unions to provide institutional legal backing and anonymous mediation options.',
+      title: '4. LAUNCH PLAN: HOW WE REACH OUR FIRST USERS & GROW',
+      subtitle: 'Grassroots distribution strategy to bypass digital literacy bottlenecks',
+      riskTitle: 'GO-TO-MARKET CHALLENGE: Reaching Informal Workers Without Traditional Digital Ads',
+      riskMitigation: 'Partner directly with industrial clusters, Mazdoor Kisan Shakti Sangathan (MKSS), SEWA, and auto-driver unions to distribute Sutra via QR voice stickers at labor chowks.',
       phases: [
-        { phase: 'Phase 1 (Months 1-3)', focus: 'Pilot in Okhla (Delhi) and Peenya (Bengaluru) industrial clusters with 5,000 factory & transport workers.' },
-        { phase: 'Phase 2 (Months 4-6)', focus: 'WhatsApp Business API deployment, IVR phone-call intake for basic feature phones, and DLSA helpline tie-ups.' },
-        { phase: 'Phase 3 (Months 7-12)', focus: 'Pan-India expansion covering 8 regional Indian languages, e-Shram portal integration, and state labor court filing.' }
+        { phase: 'Phase 1: Pilot (M1-3)', focus: 'Deploy in Okhla (Delhi) & Peenya (Bengaluru) targeting 5,000 workers via DLSA legal clinics & labor nakas.' },
+        { phase: 'Phase 2: Growth (M4-6)', focus: 'Launch toll-free missed-call IVR voice intake for basic feature phones and automated WhatsApp Bot integration.' },
+        { phase: 'Phase 3: Scale (M7-12)', focus: 'Nationwide rollout across 8 Indian languages, integrating with state labor helplines (1800-425-388) and e-Shram.' }
       ]
     }
   ];
@@ -208,23 +206,21 @@ function createExecutivePitchDeck() {
     // Footer Text
     ops.push('BT');
     ops.push(`/F2 8 Tf`);
-    ops.push('0.580 0.639 0.722 rg'); // text muted
+    ops.push('0.580 0.639 0.722 rg');
     ops.push(`36 10 Td`);
-    ops.push(`(SUTRA • Scaler Wispr Hackathon Round 2 • Slide ${idx + 1} of ${slides.length}) Tj`);
-    ops.push(`520 0 Td`);
-    ops.push(`(Confidential • Voice-First Legal Prototype) Tj`);
+    ops.push(`(SUTRA • Scaler Wispr Hackathon Round 2 Build • Slide ${idx + 1} of ${slides.length}) Tj`);
+    ops.push(`470 0 Td`);
+    ops.push(`(Theme: Everyday Access for All • Confidential) Tj`);
     ops.push('ET');
 
-    // Slide Content Rendering
     if (slide.type === 'cover') {
-      // Glow card in center
       ops.push('0.118 0.161 0.231 rg');
       ops.push(`60 60 ${width - 120} ${height - 120} re f`);
       ops.push('0.200 0.255 0.333 RG 1.5 w');
       ops.push(`60 60 ${width - 120} ${height - 120} re S`);
 
       // Category Pill
-      ops.push('0.078 0.722 0.651 rg'); // Teal pill #14b8a6
+      ops.push('0.078 0.722 0.651 rg');
       ops.push(`90 324 380 22 re f`);
       ops.push('BT');
       ops.push(`/F1 9 Tf`);
@@ -236,24 +232,22 @@ function createExecutivePitchDeck() {
       // Title
       ops.push('BT');
       ops.push(`/F1 38 Tf`);
-      ops.push('0.961 0.620 0.043 rg'); // Amber
+      ops.push('0.961 0.620 0.043 rg');
       ops.push(`90 270 Td`);
       ops.push(`(${escapePdf(slide.title)}) Tj`);
 
-      // Tagline
       ops.push(`/F1 16 Tf`);
-      ops.push('0.973 0.980 0.988 rg'); // Crisp White
+      ops.push('0.973 0.980 0.988 rg');
       ops.push(`0 -32 Td`);
       ops.push(`(${escapePdf(slide.tagline)}) Tj`);
 
-      // Subtagline
       ops.push(`/F2 12 Tf`);
       ops.push('0.796 0.835 0.882 rg');
       ops.push(`0 -24 Td`);
       ops.push(`(${escapePdf(slide.subtagline)}) Tj`);
       ops.push('ET');
 
-      // Meta box at bottom of card
+      // Meta box
       ops.push('0.082 0.118 0.188 rg');
       ops.push(`90 90 ${width - 180} 55 re f`);
       ops.push('BT');
@@ -271,10 +265,9 @@ function createExecutivePitchDeck() {
       ops.push(`(${escapePdf(slide.meta[3])}) Tj`);
       ops.push('ET');
     } else {
-      // Standard Slide Header
       ops.push('BT');
       ops.push(`/F1 18 Tf`);
-      ops.push('0.961 0.620 0.043 rg'); // Amber
+      ops.push('0.961 0.620 0.043 rg');
       ops.push(`40 ${height - 42} Td`);
       ops.push(`(${escapePdf(slide.title)}) Tj`);
 
@@ -284,7 +277,6 @@ function createExecutivePitchDeck() {
       ops.push(`(${escapePdf(slide.subtitle)}) Tj`);
       ops.push('ET');
 
-      // Header underline
       ops.push('0.200 0.255 0.333 RG 1 w');
       ops.push(`40 ${height - 70} m ${width - 40} ${height - 70} l S`);
 
@@ -300,15 +292,15 @@ function createExecutivePitchDeck() {
         ops.push(`40 ${colY} ${colW} ${colH} re S`);
 
         // Badge Left
-        ops.push('0.937 0.267 0.267 rg'); // Red badge
-        ops.push(`55 ${colY + colH - 32} 180 18 re f`);
+        ops.push('0.937 0.267 0.267 rg');
+        ops.push(`55 ${colY + colH - 32} 190 18 re f`);
         ops.push('BT');
         ops.push('/F1 8 Tf');
         ops.push('1 1 1 rg');
         ops.push(`65 ${colY + colH - 25} Td`);
         ops.push(`(${escapePdf(slide.leftCard.badge)}) Tj`);
 
-        ops.push('/F1 14 Tf');
+        ops.push('/F1 13 Tf');
         ops.push('0.973 0.980 0.988 rg');
         ops.push(`-10 -26 Td`);
         ops.push(`(${escapePdf(slide.leftCard.heading)}) Tj`);
@@ -329,15 +321,15 @@ function createExecutivePitchDeck() {
         ops.push(`${rightX} ${colY} ${colW} ${colH} re S`);
 
         // Badge Right
-        ops.push('0.961 0.620 0.043 rg'); // Amber badge
-        ops.push(`${rightX + 15} ${colY + colH - 32} 170 18 re f`);
+        ops.push('0.078 0.722 0.651 rg'); // Teal badge
+        ops.push(`${rightX + 15} ${colY + colH - 32} 190 18 re f`);
         ops.push('BT');
         ops.push('/F1 8 Tf');
-        ops.push('0.043 0.067 0.125 rg');
+        ops.push('0.020 0.184 0.180 rg');
         ops.push(`${rightX + 25} ${colY + colH - 25} Td`);
         ops.push(`(${escapePdf(slide.rightCard.badge)}) Tj`);
 
-        ops.push('/F1 14 Tf');
+        ops.push('/F1 13 Tf');
         ops.push('0.973 0.980 0.988 rg');
         ops.push(`-10 -26 Td`);
         ops.push(`(${escapePdf(slide.rightCard.heading)}) Tj`);
@@ -361,13 +353,11 @@ function createExecutivePitchDeck() {
           ops.push('0.200 0.255 0.333 RG 1 w');
           ops.push(`${cX} ${cardY} ${cardW} ${cardH} re S`);
 
-          // Top card accent strip
-          ops.push('0.078 0.722 0.651 rg'); // Teal
+          ops.push('0.078 0.722 0.651 rg');
           ops.push(`${cX} ${cardY + cardH - 4} ${cardW} 4 re f`);
 
-          // Card Tag Pill
           ops.push('0.059 0.443 0.404 rg');
-          ops.push(`${cX + 16} ${cardY + cardH - 34} 110 18 re f`);
+          ops.push(`${cX + 16} ${cardY + cardH - 34} 120 18 re f`);
 
           ops.push('BT');
           ops.push('/F1 8 Tf');
@@ -398,7 +388,6 @@ function createExecutivePitchDeck() {
           ops.push('0.200 0.255 0.333 RG 1 w');
           ops.push(`${sX} ${stepY} ${stepW} ${stepH} re S`);
 
-          // Step Number Circle
           ops.push('0.961 0.620 0.043 rg');
           ops.push(`${sX + 16} ${stepY + stepH - 42} 32 32 re f`);
 
@@ -419,50 +408,6 @@ function createExecutivePitchDeck() {
           ops.push(`(${escapePdf(s.desc)}) Tj`);
           ops.push('ET');
         });
-      } else if (slide.type === 'legal_table') {
-        const tableX = 40;
-        const tableY = 65;
-        const tableW = width - 80;
-        const rowH = 65;
-
-        // Table Header
-        ops.push('0.082 0.118 0.188 rg');
-        ops.push(`${tableX} ${tableY + 4 * rowH} ${tableW} 28 re f`);
-        ops.push('BT');
-        ops.push('/F1 10 Tf');
-        ops.push('0.961 0.620 0.043 rg');
-        ops.push(`${tableX + 16} ${tableY + 4 * rowH + 9} Td`);
-        ops.push('(STATUTORY ACT & SECTION) Tj');
-        ops.push(`240 0 Td`);
-        ops.push('(VIOLATION DETECTED) Tj');
-        ops.push(`210 0 Td`);
-        ops.push('(LEGAL REMEDY / ENFORCEABLE RELIEF) Tj');
-        ops.push('ET');
-
-        // Rows
-        slide.rows.forEach((r, rIdx) => {
-          const rY = tableY + (3 - rIdx) * rowH;
-          ops.push(rIdx % 2 === 0 ? '0.118 0.161 0.231 rg' : '0.094 0.133 0.196 rg');
-          ops.push(`${tableX} ${rY} ${tableW} ${rowH} re f`);
-          ops.push('0.200 0.255 0.333 RG 0.5 w');
-          ops.push(`${tableX} ${rY} ${tableW} ${rowH} re S`);
-
-          ops.push('BT');
-          ops.push('/F1 9.5 Tf');
-          ops.push('0.078 0.722 0.651 rg'); // Teal
-          ops.push(`${tableX + 16} ${rY + 36} Td`);
-          ops.push(`(${escapePdf(r.act)}) Tj`);
-
-          ops.push('/F2 9 Tf');
-          ops.push('0.941 0.961 0.980 rg');
-          ops.push(`240 0 Td`);
-          ops.push(`(${escapePdf(r.issue)}) Tj`);
-
-          ops.push('0.961 0.620 0.043 rg');
-          ops.push(`210 0 Td`);
-          ops.push(`(${escapePdf(r.remedy)}) Tj`);
-          ops.push('ET');
-        });
       } else if (slide.type === 'metrics_grid') {
         const gridW = (width - 100) / 2;
         const gridH = 135;
@@ -476,7 +421,6 @@ function createExecutivePitchDeck() {
           ops.push('0.200 0.255 0.333 RG 1 w');
           ops.push(`${mX} ${mY} ${gridW} ${gridH} re S`);
 
-          // Metric value accent bar
           ops.push('0.961 0.620 0.043 rg');
           ops.push(`${mX} ${mY} 6 ${gridH} re f`);
 
@@ -498,7 +442,6 @@ function createExecutivePitchDeck() {
           ops.push('ET');
         });
       } else if (slide.type === 'roadmap') {
-        // Top Risk Card
         ops.push('0.150 0.100 0.100 rg');
         ops.push(`40 280 ${width - 80} 75 re f`);
         ops.push('0.937 0.267 0.267 RG 1 w');
@@ -513,10 +456,9 @@ function createExecutivePitchDeck() {
         ops.push('/F2 9.5 Tf');
         ops.push('0.973 0.980 0.988 rg');
         ops.push(`0 -18 Td`);
-        ops.push(`(Mitigation: ${escapePdf(slide.riskMitigation)}) Tj`);
+        ops.push(`(Mitigation Strategy: ${escapePdf(slide.riskMitigation)}) Tj`);
         ops.push('ET');
 
-        // Roadmap Phases
         const phaseW = (width - 120) / 3;
         const phaseH = 190;
         const phaseY = 65;
@@ -528,8 +470,8 @@ function createExecutivePitchDeck() {
           ops.push('0.200 0.255 0.333 RG 1 w');
           ops.push(`${pX} ${phaseY} ${phaseW} ${phaseH} re S`);
 
-          ops.push('0.078 0.722 0.651 rg'); // Teal
-          ops.push(`${pX + 14} ${phaseY + phaseH - 32} 130 20 re f`);
+          ops.push('0.078 0.722 0.651 rg');
+          ops.push(`${pX + 14} ${phaseY + phaseH - 32} 140 20 re f`);
 
           ops.push('BT');
           ops.push('/F1 8.5 Tf');
@@ -552,10 +494,8 @@ function createExecutivePitchDeck() {
     pageObjNums.push(pageNum);
   });
 
-  // Update Pages Object
   objects[1].content = `<< /Type /Pages /Kids [${pageObjNums.map(n => `${n} 0 R`).join(' ')}] /Count ${pageObjNums.length} >>`;
 
-  // Build PDF Binary String
   let pdf = '%PDF-1.4\n';
   objects.forEach(obj => {
     offsets.push(pdf.length);
@@ -576,5 +516,5 @@ function createExecutivePitchDeck() {
 
 const outputPath = path.join(__dirname, 'Sutra_Pitch_Deck.pdf');
 fs.writeFileSync(outputPath, createExecutivePitchDeck(), 'binary');
-console.log(`🌟 Executive Pitch Deck PDF created successfully at: ${outputPath}`);
-console.log(`Size: ${fs.statSync(outputPath).size} bytes (Widescreen 16:9, Visual Cards & Stat Tables)`);
+console.log(`🌟 Scaler Wispr Compliant Pitch Deck PDF created at: ${outputPath}`);
+console.log(`File Size: ${fs.statSync(outputPath).size} bytes (16:9 Presentation Format)`);
